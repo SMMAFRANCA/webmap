@@ -8726,1091 +8726,599 @@ var lyr_CAR_AREA_IMOVEL_489 = new ol.layer.Vector({
                 interactive: true,
                 title: '<img src="styles/legend/CAR_AREA_IMOVEL_489.png" /> CAR_AREA_IMOVEL'
             });
-var format_S_S_2_490 = new ol.format.GeoJSON();
-var features_S_S_2_490 = format_S_S_2_490.readFeatures(json_S_S_2_490, 
+var format_SOBRA_DE_AREA2UNID79919M_490 = new ol.format.GeoJSON();
+var features_SOBRA_DE_AREA2UNID79919M_490 = format_SOBRA_DE_AREA2UNID79919M_490.readFeatures(json_SOBRA_DE_AREA2UNID79919M_490, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_S_S_2_490 = new ol.source.Vector({
+var jsonSource_SOBRA_DE_AREA2UNID79919M_490 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_S_S_2_490.addFeatures(features_S_S_2_490);
-var lyr_S_S_2_490 = new ol.layer.Vector({
+jsonSource_SOBRA_DE_AREA2UNID79919M_490.addFeatures(features_SOBRA_DE_AREA2UNID79919M_490);
+var lyr_SOBRA_DE_AREA2UNID79919M_490 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_S_S_2_490, 
-                style: style_S_S_2_490,
-                popuplayertitle: 'S_S_2',
-                interactive: true,
-                title: '<img src="styles/legend/S_S_2_490.png" /> S_S_2'
-            });
-var format_S_S_1_491 = new ol.format.GeoJSON();
-var features_S_S_1_491 = format_S_S_1_491.readFeatures(json_S_S_1_491, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_S_S_1_491 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_S_S_1_491.addFeatures(features_S_S_1_491);
-var lyr_S_S_1_491 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_S_S_1_491, 
-                style: style_S_S_1_491,
-                popuplayertitle: 'S_S_1',
-                interactive: true,
-                title: '<img src="styles/legend/S_S_1_491.png" /> S_S_1'
-            });
-var format_S_C_492 = new ol.format.GeoJSON();
-var features_S_C_492 = format_S_C_492.readFeatures(json_S_C_492, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_S_C_492 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_S_C_492.addFeatures(features_S_C_492);
-var lyr_S_C_492 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_S_C_492, 
-                style: style_S_C_492,
-                popuplayertitle: 'S_C',
-                interactive: true,
-                title: '<img src="styles/legend/S_C_492.png" /> S_C'
-            });
-var format_R_R_493 = new ol.format.GeoJSON();
-var features_R_R_493 = format_R_R_493.readFeatures(json_R_R_493, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_R_493 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_R_493.addFeatures(features_R_R_493);
-var lyr_R_R_493 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_R_493, 
-                style: style_R_R_493,
-                popuplayertitle: 'R_R',
-                interactive: true,
-                title: '<img src="styles/legend/R_R_493.png" /> R_R'
-            });
-var format_R_ID_494 = new ol.format.GeoJSON();
-var features_R_ID_494 = format_R_ID_494.readFeatures(json_R_ID_494, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_ID_494 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_ID_494.addFeatures(features_R_ID_494);
-var lyr_R_ID_494 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_ID_494, 
-                style: style_R_ID_494,
-                popuplayertitle: 'R_ID',
-                interactive: true,
-                title: '<img src="styles/legend/R_ID_494.png" /> R_ID'
-            });
-var format_R_I_495 = new ol.format.GeoJSON();
-var features_R_I_495 = format_R_I_495.readFeatures(json_R_I_495, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_I_495 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_I_495.addFeatures(features_R_I_495);
-var lyr_R_I_495 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_I_495, 
-                style: style_R_I_495,
-                popuplayertitle: 'R_I',
-                interactive: true,
-                title: '<img src="styles/legend/R_I_495.png" /> R_I'
-            });
-var format_R_ED_496 = new ol.format.GeoJSON();
-var features_R_ED_496 = format_R_ED_496.readFeatures(json_R_ED_496, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_ED_496 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_ED_496.addFeatures(features_R_ED_496);
-var lyr_R_ED_496 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_ED_496, 
-                style: style_R_ED_496,
-                popuplayertitle: 'R_ED',
-                interactive: true,
-                title: '<img src="styles/legend/R_ED_496.png" /> R_ED'
-            });
-var format_R_E_497 = new ol.format.GeoJSON();
-var features_R_E_497 = format_R_E_497.readFeatures(json_R_E_497, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_E_497 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_E_497.addFeatures(features_R_E_497);
-var lyr_R_E_497 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_E_497, 
-                style: style_R_E_497,
-                popuplayertitle: 'R_E',
-                interactive: true,
-                title: '<img src="styles/legend/R_E_497.png" /> R_E'
-            });
-var format_R_CD_498 = new ol.format.GeoJSON();
-var features_R_CD_498 = format_R_CD_498.readFeatures(json_R_CD_498, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_CD_498 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_CD_498.addFeatures(features_R_CD_498);
-var lyr_R_CD_498 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_CD_498, 
-                style: style_R_CD_498,
-                popuplayertitle: 'R_CD',
-                interactive: true,
-                title: '<img src="styles/legend/R_CD_498.png" /> R_CD'
-            });
-var format_R_C_499 = new ol.format.GeoJSON();
-var features_R_C_499 = format_R_C_499.readFeatures(json_R_C_499, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_R_C_499 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_R_C_499.addFeatures(features_R_C_499);
-var lyr_R_C_499 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_R_C_499, 
-                style: style_R_C_499,
-                popuplayertitle: 'R_C',
-                interactive: true,
-                title: '<img src="styles/legend/R_C_499.png" /> R_C'
-            });
-var format_ZONAPRESSAO_500 = new ol.format.GeoJSON();
-var features_ZONAPRESSAO_500 = format_ZONAPRESSAO_500.readFeatures(json_ZONAPRESSAO_500, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ZONAPRESSAO_500 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_ZONAPRESSAO_500.addFeatures(features_ZONAPRESSAO_500);
-var lyr_ZONAPRESSAO_500 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_ZONAPRESSAO_500, 
-                style: style_ZONAPRESSAO_500,
-                popuplayertitle: 'ZONAPRESSAO',
-                interactive: true,
-                title: '<img src="styles/legend/ZONAPRESSAO_500.png" /> ZONAPRESSAO'
-            });
-var format_ABASTECIMENTO_501 = new ol.format.GeoJSON();
-var features_ABASTECIMENTO_501 = format_ABASTECIMENTO_501.readFeatures(json_ABASTECIMENTO_501, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ABASTECIMENTO_501 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_ABASTECIMENTO_501.addFeatures(features_ABASTECIMENTO_501);
-var lyr_ABASTECIMENTO_501 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_ABASTECIMENTO_501, 
-                style: style_ABASTECIMENTO_501,
-                popuplayertitle: 'ABASTECIMENTO',
-                interactive: true,
-                title: '<img src="styles/legend/ABASTECIMENTO_501.png" /> ABASTECIMENTO'
-            });
-var format_A_REDE_EXIST_2_502 = new ol.format.GeoJSON();
-var features_A_REDE_EXIST_2_502 = format_A_REDE_EXIST_2_502.readFeatures(json_A_REDE_EXIST_2_502, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_REDE_EXIST_2_502 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_REDE_EXIST_2_502.addFeatures(features_A_REDE_EXIST_2_502);
-var lyr_A_REDE_EXIST_2_502 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_REDE_EXIST_2_502, 
-                style: style_A_REDE_EXIST_2_502,
-                popuplayertitle: 'A_REDE_EXIST_2',
-                interactive: true,
-                title: '<img src="styles/legend/A_REDE_EXIST_2_502.png" /> A_REDE_EXIST_2'
-            });
-var format_A_REDE_EXIST_1_503 = new ol.format.GeoJSON();
-var features_A_REDE_EXIST_1_503 = format_A_REDE_EXIST_1_503.readFeatures(json_A_REDE_EXIST_1_503, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_REDE_EXIST_1_503 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_REDE_EXIST_1_503.addFeatures(features_A_REDE_EXIST_1_503);
-var lyr_A_REDE_EXIST_1_503 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_REDE_EXIST_1_503, 
-                style: style_A_REDE_EXIST_1_503,
-                popuplayertitle: 'A_REDE_EXIST_1',
-                interactive: true,
-                title: '<img src="styles/legend/A_REDE_EXIST_1_503.png" /> A_REDE_EXIST_1'
-            });
-var format_A_REDE_ABAND_504 = new ol.format.GeoJSON();
-var features_A_REDE_ABAND_504 = format_A_REDE_ABAND_504.readFeatures(json_A_REDE_ABAND_504, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_REDE_ABAND_504 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_REDE_ABAND_504.addFeatures(features_A_REDE_ABAND_504);
-var lyr_A_REDE_ABAND_504 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_REDE_ABAND_504, 
-                style: style_A_REDE_ABAND_504,
-                popuplayertitle: 'A_REDE_ABAND',
-                interactive: true,
-                title: '<img src="styles/legend/A_REDE_ABAND_504.png" /> A_REDE_ABAND'
-            });
-var format_A_ELEMENTO_2_9_505 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_9_505 = format_A_ELEMENTO_2_9_505.readFeatures(json_A_ELEMENTO_2_9_505, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_9_505 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_9_505.addFeatures(features_A_ELEMENTO_2_9_505);
-var lyr_A_ELEMENTO_2_9_505 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_9_505, 
-                style: style_A_ELEMENTO_2_9_505,
-                popuplayertitle: 'A_ELEMENTO_2_9',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_9_505.png" /> A_ELEMENTO_2_9'
-            });
-var format_A_ELEMENTO_2_8_506 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_8_506 = format_A_ELEMENTO_2_8_506.readFeatures(json_A_ELEMENTO_2_8_506, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_8_506 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_8_506.addFeatures(features_A_ELEMENTO_2_8_506);
-var lyr_A_ELEMENTO_2_8_506 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_8_506, 
-                style: style_A_ELEMENTO_2_8_506,
-                popuplayertitle: 'A_ELEMENTO_2_8',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_8_506.png" /> A_ELEMENTO_2_8'
-            });
-var format_A_ELEMENTO_2_7_507 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_7_507 = format_A_ELEMENTO_2_7_507.readFeatures(json_A_ELEMENTO_2_7_507, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_7_507 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_7_507.addFeatures(features_A_ELEMENTO_2_7_507);
-var lyr_A_ELEMENTO_2_7_507 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_7_507, 
-                style: style_A_ELEMENTO_2_7_507,
-                popuplayertitle: 'A_ELEMENTO_2_7',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_7_507.png" /> A_ELEMENTO_2_7'
-            });
-var format_A_ELEMENTO_2_6_508 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_6_508 = format_A_ELEMENTO_2_6_508.readFeatures(json_A_ELEMENTO_2_6_508, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_6_508 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_6_508.addFeatures(features_A_ELEMENTO_2_6_508);
-var lyr_A_ELEMENTO_2_6_508 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_6_508, 
-                style: style_A_ELEMENTO_2_6_508,
-                popuplayertitle: 'A_ELEMENTO_2_6',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_6_508.png" /> A_ELEMENTO_2_6'
-            });
-var format_A_ELEMENTO_2_5_509 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_5_509 = format_A_ELEMENTO_2_5_509.readFeatures(json_A_ELEMENTO_2_5_509, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_5_509 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_5_509.addFeatures(features_A_ELEMENTO_2_5_509);
-var lyr_A_ELEMENTO_2_5_509 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_5_509, 
-                style: style_A_ELEMENTO_2_5_509,
-                popuplayertitle: 'A_ELEMENTO_2_5',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_5_509.png" /> A_ELEMENTO_2_5'
-            });
-var format_A_ELEMENTO_2_4_510 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_4_510 = format_A_ELEMENTO_2_4_510.readFeatures(json_A_ELEMENTO_2_4_510, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_4_510 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_4_510.addFeatures(features_A_ELEMENTO_2_4_510);
-var lyr_A_ELEMENTO_2_4_510 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_4_510, 
-                style: style_A_ELEMENTO_2_4_510,
-                popuplayertitle: 'A_ELEMENTO_2_4',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_4_510.png" /> A_ELEMENTO_2_4'
-            });
-var format_A_ELEMENTO_2_3_511 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_3_511 = format_A_ELEMENTO_2_3_511.readFeatures(json_A_ELEMENTO_2_3_511, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_3_511 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_3_511.addFeatures(features_A_ELEMENTO_2_3_511);
-var lyr_A_ELEMENTO_2_3_511 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_3_511, 
-                style: style_A_ELEMENTO_2_3_511,
-                popuplayertitle: 'A_ELEMENTO_2_3',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_3_511.png" /> A_ELEMENTO_2_3'
-            });
-var format_A_ELEMENTO_2_2_512 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_2_512 = format_A_ELEMENTO_2_2_512.readFeatures(json_A_ELEMENTO_2_2_512, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_2_512 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_2_512.addFeatures(features_A_ELEMENTO_2_2_512);
-var lyr_A_ELEMENTO_2_2_512 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_2_512, 
-                style: style_A_ELEMENTO_2_2_512,
-                popuplayertitle: 'A_ELEMENTO_2_2',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_2_512.png" /> A_ELEMENTO_2_2'
-            });
-var format_A_ELEMENTO_2_1_513 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_2_1_513 = format_A_ELEMENTO_2_1_513.readFeatures(json_A_ELEMENTO_2_1_513, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_2_1_513 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_2_1_513.addFeatures(features_A_ELEMENTO_2_1_513);
-var lyr_A_ELEMENTO_2_1_513 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_2_1_513, 
-                style: style_A_ELEMENTO_2_1_513,
-                popuplayertitle: 'A_ELEMENTO_2_1',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_2_1_513.png" /> A_ELEMENTO_2_1'
-            });
-var format_A_ELEMENTO_1_4_514 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_1_4_514 = format_A_ELEMENTO_1_4_514.readFeatures(json_A_ELEMENTO_1_4_514, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_1_4_514 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_1_4_514.addFeatures(features_A_ELEMENTO_1_4_514);
-var lyr_A_ELEMENTO_1_4_514 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_1_4_514, 
-                style: style_A_ELEMENTO_1_4_514,
-                popuplayertitle: 'A_ELEMENTO_1_4',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_1_4_514.png" /> A_ELEMENTO_1_4'
-            });
-var format_A_ELEMENTO_1_3_515 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_1_3_515 = format_A_ELEMENTO_1_3_515.readFeatures(json_A_ELEMENTO_1_3_515, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_1_3_515 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_1_3_515.addFeatures(features_A_ELEMENTO_1_3_515);
-var lyr_A_ELEMENTO_1_3_515 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_1_3_515, 
-                style: style_A_ELEMENTO_1_3_515,
-                popuplayertitle: 'A_ELEMENTO_1_3',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_1_3_515.png" /> A_ELEMENTO_1_3'
-            });
-var format_A_ELEMENTO_1_2_516 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_1_2_516 = format_A_ELEMENTO_1_2_516.readFeatures(json_A_ELEMENTO_1_2_516, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_1_2_516 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_1_2_516.addFeatures(features_A_ELEMENTO_1_2_516);
-var lyr_A_ELEMENTO_1_2_516 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_1_2_516, 
-                style: style_A_ELEMENTO_1_2_516,
-                popuplayertitle: 'A_ELEMENTO_1_2',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_1_2_516.png" /> A_ELEMENTO_1_2'
-            });
-var format_A_ELEMENTO_1_1_517 = new ol.format.GeoJSON();
-var features_A_ELEMENTO_1_1_517 = format_A_ELEMENTO_1_1_517.readFeatures(json_A_ELEMENTO_1_1_517, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ELEMENTO_1_1_517 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ELEMENTO_1_1_517.addFeatures(features_A_ELEMENTO_1_1_517);
-var lyr_A_ELEMENTO_1_1_517 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ELEMENTO_1_1_517, 
-                style: style_A_ELEMENTO_1_1_517,
-                popuplayertitle: 'A_ELEMENTO_1_1',
-                interactive: true,
-                title: '<img src="styles/legend/A_ELEMENTO_1_1_517.png" /> A_ELEMENTO_1_1'
-            });
-var format_A_ADU_PROJ_518 = new ol.format.GeoJSON();
-var features_A_ADU_PROJ_518 = format_A_ADU_PROJ_518.readFeatures(json_A_ADU_PROJ_518, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ADU_PROJ_518 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ADU_PROJ_518.addFeatures(features_A_ADU_PROJ_518);
-var lyr_A_ADU_PROJ_518 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ADU_PROJ_518, 
-                style: style_A_ADU_PROJ_518,
-                popuplayertitle: 'A_ADU_PROJ',
-                interactive: true,
-                title: '<img src="styles/legend/A_ADU_PROJ_518.png" /> A_ADU_PROJ'
-            });
-var format_A_ADU_EXIST_519 = new ol.format.GeoJSON();
-var features_A_ADU_EXIST_519 = format_A_ADU_EXIST_519.readFeatures(json_A_ADU_EXIST_519, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ADU_EXIST_519 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ADU_EXIST_519.addFeatures(features_A_ADU_EXIST_519);
-var lyr_A_ADU_EXIST_519 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ADU_EXIST_519, 
-                style: style_A_ADU_EXIST_519,
-                popuplayertitle: 'A_ADU_EXIST',
-                interactive: true,
-                title: '<img src="styles/legend/A_ADU_EXIST_519.png" /> A_ADU_EXIST'
-            });
-var format_A_ADU_ABAND_520 = new ol.format.GeoJSON();
-var features_A_ADU_ABAND_520 = format_A_ADU_ABAND_520.readFeatures(json_A_ADU_ABAND_520, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_A_ADU_ABAND_520 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_A_ADU_ABAND_520.addFeatures(features_A_ADU_ABAND_520);
-var lyr_A_ADU_ABAND_520 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_A_ADU_ABAND_520, 
-                style: style_A_ADU_ABAND_520,
-                popuplayertitle: 'A_ADU_ABAND',
-                interactive: true,
-                title: '<img src="styles/legend/A_ADU_ABAND_520.png" /> A_ADU_ABAND'
-            });
-var format_IP_ILUMINACAO_PUBLICA_521 = new ol.format.GeoJSON();
-var features_IP_ILUMINACAO_PUBLICA_521 = format_IP_ILUMINACAO_PUBLICA_521.readFeatures(json_IP_ILUMINACAO_PUBLICA_521, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_IP_ILUMINACAO_PUBLICA_521 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_IP_ILUMINACAO_PUBLICA_521.addFeatures(features_IP_ILUMINACAO_PUBLICA_521);
-var lyr_IP_ILUMINACAO_PUBLICA_521 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_IP_ILUMINACAO_PUBLICA_521, 
-                style: style_IP_ILUMINACAO_PUBLICA_521,
-                popuplayertitle: 'IP_ILUMINACAO_PUBLICA',
-                interactive: true,
-                title: '<img src="styles/legend/IP_ILUMINACAO_PUBLICA_521.png" /> IP_ILUMINACAO_PUBLICA'
-            });
-var format_SOBRA_DE_AREA2UNID79919M_522 = new ol.format.GeoJSON();
-var features_SOBRA_DE_AREA2UNID79919M_522 = format_SOBRA_DE_AREA2UNID79919M_522.readFeatures(json_SOBRA_DE_AREA2UNID79919M_522, 
-            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_SOBRA_DE_AREA2UNID79919M_522 = new ol.source.Vector({
-    attributions: ' ',
-});
-jsonSource_SOBRA_DE_AREA2UNID79919M_522.addFeatures(features_SOBRA_DE_AREA2UNID79919M_522);
-var lyr_SOBRA_DE_AREA2UNID79919M_522 = new ol.layer.Vector({
-                declutter: false,
-                source:jsonSource_SOBRA_DE_AREA2UNID79919M_522, 
-                style: style_SOBRA_DE_AREA2UNID79919M_522,
+                source:jsonSource_SOBRA_DE_AREA2UNID79919M_490, 
+                style: style_SOBRA_DE_AREA2UNID79919M_490,
                 popuplayertitle: 'SOBRA_DE_AREA (2 UNID. / 799,19 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/SOBRA_DE_AREA2UNID79919M_522.png" /> SOBRA_DE_AREA (2 UNID. / 799,19 M²)'
+                title: '<img src="styles/legend/SOBRA_DE_AREA2UNID79919M_490.png" /> SOBRA_DE_AREA (2 UNID. / 799,19 M²)'
             });
-var format_LOTEAMENTO_FECHADO150UNID70793681M_523 = new ol.format.GeoJSON();
-var features_LOTEAMENTO_FECHADO150UNID70793681M_523 = format_LOTEAMENTO_FECHADO150UNID70793681M_523.readFeatures(json_LOTEAMENTO_FECHADO150UNID70793681M_523, 
+var format_LOTEAMENTO_FECHADO150UNID70793681M_491 = new ol.format.GeoJSON();
+var features_LOTEAMENTO_FECHADO150UNID70793681M_491 = format_LOTEAMENTO_FECHADO150UNID70793681M_491.readFeatures(json_LOTEAMENTO_FECHADO150UNID70793681M_491, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_523 = new ol.source.Vector({
+var jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_491 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_523.addFeatures(features_LOTEAMENTO_FECHADO150UNID70793681M_523);
-var lyr_LOTEAMENTO_FECHADO150UNID70793681M_523 = new ol.layer.Vector({
+jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_491.addFeatures(features_LOTEAMENTO_FECHADO150UNID70793681M_491);
+var lyr_LOTEAMENTO_FECHADO150UNID70793681M_491 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_523, 
-                style: style_LOTEAMENTO_FECHADO150UNID70793681M_523,
+                source:jsonSource_LOTEAMENTO_FECHADO150UNID70793681M_491, 
+                style: style_LOTEAMENTO_FECHADO150UNID70793681M_491,
                 popuplayertitle: 'LOTEAMENTO_FECHADO (150 UNID. / 707.936,81 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LOTEAMENTO_FECHADO150UNID70793681M_523.png" /> LOTEAMENTO_FECHADO (150 UNID. / 707.936,81 M²)'
+                title: '<img src="styles/legend/LOTEAMENTO_FECHADO150UNID70793681M_491.png" /> LOTEAMENTO_FECHADO (150 UNID. / 707.936,81 M²)'
             });
-var format_LOTE_EMDEF10UNID218783M_524 = new ol.format.GeoJSON();
-var features_LOTE_EMDEF10UNID218783M_524 = format_LOTE_EMDEF10UNID218783M_524.readFeatures(json_LOTE_EMDEF10UNID218783M_524, 
+var format_LOTE_EMDEF10UNID218783M_492 = new ol.format.GeoJSON();
+var features_LOTE_EMDEF10UNID218783M_492 = format_LOTE_EMDEF10UNID218783M_492.readFeatures(json_LOTE_EMDEF10UNID218783M_492, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE_EMDEF10UNID218783M_524 = new ol.source.Vector({
+var jsonSource_LOTE_EMDEF10UNID218783M_492 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE_EMDEF10UNID218783M_524.addFeatures(features_LOTE_EMDEF10UNID218783M_524);
-var lyr_LOTE_EMDEF10UNID218783M_524 = new ol.layer.Vector({
+jsonSource_LOTE_EMDEF10UNID218783M_492.addFeatures(features_LOTE_EMDEF10UNID218783M_492);
+var lyr_LOTE_EMDEF10UNID218783M_492 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE_EMDEF10UNID218783M_524, 
-                style: style_LOTE_EMDEF10UNID218783M_524,
+                source:jsonSource_LOTE_EMDEF10UNID218783M_492, 
+                style: style_LOTE_EMDEF10UNID218783M_492,
                 popuplayertitle: 'LOTE_EMDEF (10 UNID. / 2.187,83 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE_EMDEF10UNID218783M_524.png" /> LOTE_EMDEF (10 UNID. / 2.187,83 M²)'
+                title: '<img src="styles/legend/LOTE_EMDEF10UNID218783M_492.png" /> LOTE_EMDEF (10 UNID. / 2.187,83 M²)'
             });
-var format_LOTE_EMDEF_525 = new ol.format.GeoJSON();
-var features_LOTE_EMDEF_525 = format_LOTE_EMDEF_525.readFeatures(json_LOTE_EMDEF_525, 
+var format_LOTE_EMDEF_493 = new ol.format.GeoJSON();
+var features_LOTE_EMDEF_493 = format_LOTE_EMDEF_493.readFeatures(json_LOTE_EMDEF_493, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE_EMDEF_525 = new ol.source.Vector({
+var jsonSource_LOTE_EMDEF_493 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE_EMDEF_525.addFeatures(features_LOTE_EMDEF_525);
-var lyr_LOTE_EMDEF_525 = new ol.layer.Vector({
+jsonSource_LOTE_EMDEF_493.addFeatures(features_LOTE_EMDEF_493);
+var lyr_LOTE_EMDEF_493 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE_EMDEF_525, 
-                style: style_LOTE_EMDEF_525,
+                source:jsonSource_LOTE_EMDEF_493, 
+                style: style_LOTE_EMDEF_493,
                 popuplayertitle: 'LOTE_EMDEF',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE_EMDEF_525.png" /> LOTE_EMDEF'
+                title: '<img src="styles/legend/LOTE_EMDEF_493.png" /> LOTE_EMDEF'
             });
-var format_LOTE_COM_EDIFICACAO20UNID508062M_526 = new ol.format.GeoJSON();
-var features_LOTE_COM_EDIFICACAO20UNID508062M_526 = format_LOTE_COM_EDIFICACAO20UNID508062M_526.readFeatures(json_LOTE_COM_EDIFICACAO20UNID508062M_526, 
+var format_LOTE_COM_EDIFICACAO20UNID508062M_494 = new ol.format.GeoJSON();
+var features_LOTE_COM_EDIFICACAO20UNID508062M_494 = format_LOTE_COM_EDIFICACAO20UNID508062M_494.readFeatures(json_LOTE_COM_EDIFICACAO20UNID508062M_494, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_526 = new ol.source.Vector({
+var jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_494 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_526.addFeatures(features_LOTE_COM_EDIFICACAO20UNID508062M_526);
-var lyr_LOTE_COM_EDIFICACAO20UNID508062M_526 = new ol.layer.Vector({
+jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_494.addFeatures(features_LOTE_COM_EDIFICACAO20UNID508062M_494);
+var lyr_LOTE_COM_EDIFICACAO20UNID508062M_494 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_526, 
-                style: style_LOTE_COM_EDIFICACAO20UNID508062M_526,
+                source:jsonSource_LOTE_COM_EDIFICACAO20UNID508062M_494, 
+                style: style_LOTE_COM_EDIFICACAO20UNID508062M_494,
                 popuplayertitle: 'LOTE_COM_EDIFICACAO (20 UNID. / 5.080,62 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE_COM_EDIFICACAO20UNID508062M_526.png" /> LOTE_COM_EDIFICACAO (20 UNID. / 5.080,62 M²)'
+                title: '<img src="styles/legend/LOTE_COM_EDIFICACAO20UNID508062M_494.png" /> LOTE_COM_EDIFICACAO (20 UNID. / 5.080,62 M²)'
             });
-var format_LOTE_COM_EDIFICACAO_527 = new ol.format.GeoJSON();
-var features_LOTE_COM_EDIFICACAO_527 = format_LOTE_COM_EDIFICACAO_527.readFeatures(json_LOTE_COM_EDIFICACAO_527, 
+var format_LOTE_COM_EDIFICACAO_495 = new ol.format.GeoJSON();
+var features_LOTE_COM_EDIFICACAO_495 = format_LOTE_COM_EDIFICACAO_495.readFeatures(json_LOTE_COM_EDIFICACAO_495, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE_COM_EDIFICACAO_527 = new ol.source.Vector({
+var jsonSource_LOTE_COM_EDIFICACAO_495 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE_COM_EDIFICACAO_527.addFeatures(features_LOTE_COM_EDIFICACAO_527);
-var lyr_LOTE_COM_EDIFICACAO_527 = new ol.layer.Vector({
+jsonSource_LOTE_COM_EDIFICACAO_495.addFeatures(features_LOTE_COM_EDIFICACAO_495);
+var lyr_LOTE_COM_EDIFICACAO_495 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE_COM_EDIFICACAO_527, 
-                style: style_LOTE_COM_EDIFICACAO_527,
+                source:jsonSource_LOTE_COM_EDIFICACAO_495, 
+                style: style_LOTE_COM_EDIFICACAO_495,
                 popuplayertitle: 'LOTE_COM_EDIFICACAO',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE_COM_EDIFICACAO_527.png" /> LOTE_COM_EDIFICACAO'
+                title: '<img src="styles/legend/LOTE_COM_EDIFICACAO_495.png" /> LOTE_COM_EDIFICACAO'
             });
-var format_LOTE252UNID7530210M_528 = new ol.format.GeoJSON();
-var features_LOTE252UNID7530210M_528 = format_LOTE252UNID7530210M_528.readFeatures(json_LOTE252UNID7530210M_528, 
+var format_LOTE252UNID7530210M_496 = new ol.format.GeoJSON();
+var features_LOTE252UNID7530210M_496 = format_LOTE252UNID7530210M_496.readFeatures(json_LOTE252UNID7530210M_496, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE252UNID7530210M_528 = new ol.source.Vector({
+var jsonSource_LOTE252UNID7530210M_496 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE252UNID7530210M_528.addFeatures(features_LOTE252UNID7530210M_528);
-var lyr_LOTE252UNID7530210M_528 = new ol.layer.Vector({
+jsonSource_LOTE252UNID7530210M_496.addFeatures(features_LOTE252UNID7530210M_496);
+var lyr_LOTE252UNID7530210M_496 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE252UNID7530210M_528, 
-                style: style_LOTE252UNID7530210M_528,
+                source:jsonSource_LOTE252UNID7530210M_496, 
+                style: style_LOTE252UNID7530210M_496,
                 popuplayertitle: 'LOTE (252 UNID. / 75.302,10 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE252UNID7530210M_528.png" /> LOTE (252 UNID. / 75.302,10 M²)'
+                title: '<img src="styles/legend/LOTE252UNID7530210M_496.png" /> LOTE (252 UNID. / 75.302,10 M²)'
             });
-var format_LOTE_529 = new ol.format.GeoJSON();
-var features_LOTE_529 = format_LOTE_529.readFeatures(json_LOTE_529, 
+var format_LOTE_497 = new ol.format.GeoJSON();
+var features_LOTE_497 = format_LOTE_497.readFeatures(json_LOTE_497, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LOTE_529 = new ol.source.Vector({
+var jsonSource_LOTE_497 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LOTE_529.addFeatures(features_LOTE_529);
-var lyr_LOTE_529 = new ol.layer.Vector({
+jsonSource_LOTE_497.addFeatures(features_LOTE_497);
+var lyr_LOTE_497 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LOTE_529, 
-                style: style_LOTE_529,
+                source:jsonSource_LOTE_497, 
+                style: style_LOTE_497,
                 popuplayertitle: 'LOTE',
                 interactive: true,
-                title: '<img src="styles/legend/LOTE_529.png" /> LOTE'
+                title: '<img src="styles/legend/LOTE_497.png" /> LOTE'
             });
-var format_LEILAO_PROCESSO_7954202537196UNID3239123M_530 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_7954202537196UNID3239123M_530 = format_LEILAO_PROCESSO_7954202537196UNID3239123M_530.readFeatures(json_LEILAO_PROCESSO_7954202537196UNID3239123M_530, 
+var format_LEILAO_PROCESSO_7954202537196UNID3239123M_498 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_7954202537196UNID3239123M_498 = format_LEILAO_PROCESSO_7954202537196UNID3239123M_498.readFeatures(json_LEILAO_PROCESSO_7954202537196UNID3239123M_498, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_530 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_498 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_530.addFeatures(features_LEILAO_PROCESSO_7954202537196UNID3239123M_530);
-var lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_498.addFeatures(features_LEILAO_PROCESSO_7954202537196UNID3239123M_498);
+var lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_530, 
-                style: style_LEILAO_PROCESSO_7954202537196UNID3239123M_530,
+                source:jsonSource_LEILAO_PROCESSO_7954202537196UNID3239123M_498, 
+                style: style_LEILAO_PROCESSO_7954202537196UNID3239123M_498,
                 popuplayertitle: 'LEILAO_PROCESSO_7954/2025-37 (196 UNID. / 32.391,23 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_7954202537196UNID3239123M_530.png" /> LEILAO_PROCESSO_7954/2025-37 (196 UNID. / 32.391,23 M²)'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_7954202537196UNID3239123M_498.png" /> LEILAO_PROCESSO_7954/2025-37 (196 UNID. / 32.391,23 M²)'
             });
-var format_LEILAO_PROCESSO_7954202537_531 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_7954202537_531 = format_LEILAO_PROCESSO_7954202537_531.readFeatures(json_LEILAO_PROCESSO_7954202537_531, 
+var format_LEILAO_PROCESSO_7954202537_499 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_7954202537_499 = format_LEILAO_PROCESSO_7954202537_499.readFeatures(json_LEILAO_PROCESSO_7954202537_499, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_7954202537_531 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_7954202537_499 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_7954202537_531.addFeatures(features_LEILAO_PROCESSO_7954202537_531);
-var lyr_LEILAO_PROCESSO_7954202537_531 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_7954202537_499.addFeatures(features_LEILAO_PROCESSO_7954202537_499);
+var lyr_LEILAO_PROCESSO_7954202537_499 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_7954202537_531, 
-                style: style_LEILAO_PROCESSO_7954202537_531,
+                source:jsonSource_LEILAO_PROCESSO_7954202537_499, 
+                style: style_LEILAO_PROCESSO_7954202537_499,
                 popuplayertitle: 'LEILAO_PROCESSO_7954/2025-37',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_7954202537_531.png" /> LEILAO_PROCESSO_7954/2025-37'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_7954202537_499.png" /> LEILAO_PROCESSO_7954/2025-37'
             });
-var format_LEILAO_PROCESSO_2652520256922UNID352000M_532 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_2652520256922UNID352000M_532 = format_LEILAO_PROCESSO_2652520256922UNID352000M_532.readFeatures(json_LEILAO_PROCESSO_2652520256922UNID352000M_532, 
+var format_LEILAO_PROCESSO_2652520256922UNID352000M_500 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_2652520256922UNID352000M_500 = format_LEILAO_PROCESSO_2652520256922UNID352000M_500.readFeatures(json_LEILAO_PROCESSO_2652520256922UNID352000M_500, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_532 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_500 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_532.addFeatures(features_LEILAO_PROCESSO_2652520256922UNID352000M_532);
-var lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_500.addFeatures(features_LEILAO_PROCESSO_2652520256922UNID352000M_500);
+var lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_532, 
-                style: style_LEILAO_PROCESSO_2652520256922UNID352000M_532,
+                source:jsonSource_LEILAO_PROCESSO_2652520256922UNID352000M_500, 
+                style: style_LEILAO_PROCESSO_2652520256922UNID352000M_500,
                 popuplayertitle: 'LEILAO_PROCESSO_26525/2025-69 (22 UNID. / 3.520,00 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_2652520256922UNID352000M_532.png" /> LEILAO_PROCESSO_26525/2025-69 (22 UNID. / 3.520,00 M²)'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_2652520256922UNID352000M_500.png" /> LEILAO_PROCESSO_26525/2025-69 (22 UNID. / 3.520,00 M²)'
             });
-var format_LEILAO_PROCESSO_26525202569_533 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_26525202569_533 = format_LEILAO_PROCESSO_26525202569_533.readFeatures(json_LEILAO_PROCESSO_26525202569_533, 
+var format_LEILAO_PROCESSO_26525202569_501 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_26525202569_501 = format_LEILAO_PROCESSO_26525202569_501.readFeatures(json_LEILAO_PROCESSO_26525202569_501, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_26525202569_533 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_26525202569_501 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_26525202569_533.addFeatures(features_LEILAO_PROCESSO_26525202569_533);
-var lyr_LEILAO_PROCESSO_26525202569_533 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_26525202569_501.addFeatures(features_LEILAO_PROCESSO_26525202569_501);
+var lyr_LEILAO_PROCESSO_26525202569_501 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_26525202569_533, 
-                style: style_LEILAO_PROCESSO_26525202569_533,
+                source:jsonSource_LEILAO_PROCESSO_26525202569_501, 
+                style: style_LEILAO_PROCESSO_26525202569_501,
                 popuplayertitle: 'LEILAO_PROCESSO_26525/2025-69',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_26525202569_533.png" /> LEILAO_PROCESSO_26525/2025-69'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_26525202569_501.png" /> LEILAO_PROCESSO_26525/2025-69'
             });
-var format_LEILAO_PROCESSO_2198620254518UNID2092083M_534 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_2198620254518UNID2092083M_534 = format_LEILAO_PROCESSO_2198620254518UNID2092083M_534.readFeatures(json_LEILAO_PROCESSO_2198620254518UNID2092083M_534, 
+var format_LEILAO_PROCESSO_2198620254518UNID2092083M_502 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_2198620254518UNID2092083M_502 = format_LEILAO_PROCESSO_2198620254518UNID2092083M_502.readFeatures(json_LEILAO_PROCESSO_2198620254518UNID2092083M_502, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_534 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_502 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_534.addFeatures(features_LEILAO_PROCESSO_2198620254518UNID2092083M_534);
-var lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_502.addFeatures(features_LEILAO_PROCESSO_2198620254518UNID2092083M_502);
+var lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_534, 
-                style: style_LEILAO_PROCESSO_2198620254518UNID2092083M_534,
+                source:jsonSource_LEILAO_PROCESSO_2198620254518UNID2092083M_502, 
+                style: style_LEILAO_PROCESSO_2198620254518UNID2092083M_502,
                 popuplayertitle: 'LEILAO_PROCESSO_21986/2025-45 (18 UNID. / 20.920,83 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_2198620254518UNID2092083M_534.png" /> LEILAO_PROCESSO_21986/2025-45 (18 UNID. / 20.920,83 M²)'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_2198620254518UNID2092083M_502.png" /> LEILAO_PROCESSO_21986/2025-45 (18 UNID. / 20.920,83 M²)'
             });
-var format_LEILAO_PROCESSO_21986202545_535 = new ol.format.GeoJSON();
-var features_LEILAO_PROCESSO_21986202545_535 = format_LEILAO_PROCESSO_21986202545_535.readFeatures(json_LEILAO_PROCESSO_21986202545_535, 
+var format_LEILAO_PROCESSO_21986202545_503 = new ol.format.GeoJSON();
+var features_LEILAO_PROCESSO_21986202545_503 = format_LEILAO_PROCESSO_21986202545_503.readFeatures(json_LEILAO_PROCESSO_21986202545_503, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_PROCESSO_21986202545_535 = new ol.source.Vector({
+var jsonSource_LEILAO_PROCESSO_21986202545_503 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_PROCESSO_21986202545_535.addFeatures(features_LEILAO_PROCESSO_21986202545_535);
-var lyr_LEILAO_PROCESSO_21986202545_535 = new ol.layer.Vector({
+jsonSource_LEILAO_PROCESSO_21986202545_503.addFeatures(features_LEILAO_PROCESSO_21986202545_503);
+var lyr_LEILAO_PROCESSO_21986202545_503 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_PROCESSO_21986202545_535, 
-                style: style_LEILAO_PROCESSO_21986202545_535,
+                source:jsonSource_LEILAO_PROCESSO_21986202545_503, 
+                style: style_LEILAO_PROCESSO_21986202545_503,
                 popuplayertitle: 'LEILAO_PROCESSO_21986/2025-45',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_PROCESSO_21986202545_535.png" /> LEILAO_PROCESSO_21986/2025-45'
+                title: '<img src="styles/legend/LEILAO_PROCESSO_21986202545_503.png" /> LEILAO_PROCESSO_21986/2025-45'
             });
-var format_LEILAO_HOMOLOGADO4UNID334770M_536 = new ol.format.GeoJSON();
-var features_LEILAO_HOMOLOGADO4UNID334770M_536 = format_LEILAO_HOMOLOGADO4UNID334770M_536.readFeatures(json_LEILAO_HOMOLOGADO4UNID334770M_536, 
+var format_LEILAO_HOMOLOGADO4UNID334770M_504 = new ol.format.GeoJSON();
+var features_LEILAO_HOMOLOGADO4UNID334770M_504 = format_LEILAO_HOMOLOGADO4UNID334770M_504.readFeatures(json_LEILAO_HOMOLOGADO4UNID334770M_504, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_HOMOLOGADO4UNID334770M_536 = new ol.source.Vector({
+var jsonSource_LEILAO_HOMOLOGADO4UNID334770M_504 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_HOMOLOGADO4UNID334770M_536.addFeatures(features_LEILAO_HOMOLOGADO4UNID334770M_536);
-var lyr_LEILAO_HOMOLOGADO4UNID334770M_536 = new ol.layer.Vector({
+jsonSource_LEILAO_HOMOLOGADO4UNID334770M_504.addFeatures(features_LEILAO_HOMOLOGADO4UNID334770M_504);
+var lyr_LEILAO_HOMOLOGADO4UNID334770M_504 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_HOMOLOGADO4UNID334770M_536, 
-                style: style_LEILAO_HOMOLOGADO4UNID334770M_536,
+                source:jsonSource_LEILAO_HOMOLOGADO4UNID334770M_504, 
+                style: style_LEILAO_HOMOLOGADO4UNID334770M_504,
                 popuplayertitle: 'LEILAO_HOMOLOGADO (4 UNID. / 3.347,70 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_HOMOLOGADO4UNID334770M_536.png" /> LEILAO_HOMOLOGADO (4 UNID. / 3.347,70 M²)'
+                title: '<img src="styles/legend/LEILAO_HOMOLOGADO4UNID334770M_504.png" /> LEILAO_HOMOLOGADO (4 UNID. / 3.347,70 M²)'
             });
-var format_LEILAO_HOMOLOGADO_537 = new ol.format.GeoJSON();
-var features_LEILAO_HOMOLOGADO_537 = format_LEILAO_HOMOLOGADO_537.readFeatures(json_LEILAO_HOMOLOGADO_537, 
+var format_LEILAO_HOMOLOGADO_505 = new ol.format.GeoJSON();
+var features_LEILAO_HOMOLOGADO_505 = format_LEILAO_HOMOLOGADO_505.readFeatures(json_LEILAO_HOMOLOGADO_505, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_LEILAO_HOMOLOGADO_537 = new ol.source.Vector({
+var jsonSource_LEILAO_HOMOLOGADO_505 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_LEILAO_HOMOLOGADO_537.addFeatures(features_LEILAO_HOMOLOGADO_537);
-var lyr_LEILAO_HOMOLOGADO_537 = new ol.layer.Vector({
+jsonSource_LEILAO_HOMOLOGADO_505.addFeatures(features_LEILAO_HOMOLOGADO_505);
+var lyr_LEILAO_HOMOLOGADO_505 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_LEILAO_HOMOLOGADO_537, 
-                style: style_LEILAO_HOMOLOGADO_537,
+                source:jsonSource_LEILAO_HOMOLOGADO_505, 
+                style: style_LEILAO_HOMOLOGADO_505,
                 popuplayertitle: 'LEILAO_HOMOLOGADO',
                 interactive: true,
-                title: '<img src="styles/legend/LEILAO_HOMOLOGADO_537.png" /> LEILAO_HOMOLOGADO'
+                title: '<img src="styles/legend/LEILAO_HOMOLOGADO_505.png" /> LEILAO_HOMOLOGADO'
             });
-var format_AREA_VERDE2019UNID845340924M_538 = new ol.format.GeoJSON();
-var features_AREA_VERDE2019UNID845340924M_538 = format_AREA_VERDE2019UNID845340924M_538.readFeatures(json_AREA_VERDE2019UNID845340924M_538, 
+var format_AREA_VERDE2019UNID845340924M_506 = new ol.format.GeoJSON();
+var features_AREA_VERDE2019UNID845340924M_506 = format_AREA_VERDE2019UNID845340924M_506.readFeatures(json_AREA_VERDE2019UNID845340924M_506, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AREA_VERDE2019UNID845340924M_538 = new ol.source.Vector({
+var jsonSource_AREA_VERDE2019UNID845340924M_506 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AREA_VERDE2019UNID845340924M_538.addFeatures(features_AREA_VERDE2019UNID845340924M_538);
-var lyr_AREA_VERDE2019UNID845340924M_538 = new ol.layer.Vector({
+jsonSource_AREA_VERDE2019UNID845340924M_506.addFeatures(features_AREA_VERDE2019UNID845340924M_506);
+var lyr_AREA_VERDE2019UNID845340924M_506 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AREA_VERDE2019UNID845340924M_538, 
-                style: style_AREA_VERDE2019UNID845340924M_538,
+                source:jsonSource_AREA_VERDE2019UNID845340924M_506, 
+                style: style_AREA_VERDE2019UNID845340924M_506,
                 popuplayertitle: 'AREA_VERDE (2019 UNID. / 8.453.409,24 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/AREA_VERDE2019UNID845340924M_538.png" /> AREA_VERDE (2019 UNID. / 8.453.409,24 M²)'
+                title: '<img src="styles/legend/AREA_VERDE2019UNID845340924M_506.png" /> AREA_VERDE (2019 UNID. / 8.453.409,24 M²)'
             });
-var format_AREA_PATRIMONIAL69UNID121924073M_539 = new ol.format.GeoJSON();
-var features_AREA_PATRIMONIAL69UNID121924073M_539 = format_AREA_PATRIMONIAL69UNID121924073M_539.readFeatures(json_AREA_PATRIMONIAL69UNID121924073M_539, 
+var format_AREA_PATRIMONIAL69UNID121924073M_507 = new ol.format.GeoJSON();
+var features_AREA_PATRIMONIAL69UNID121924073M_507 = format_AREA_PATRIMONIAL69UNID121924073M_507.readFeatures(json_AREA_PATRIMONIAL69UNID121924073M_507, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AREA_PATRIMONIAL69UNID121924073M_539 = new ol.source.Vector({
+var jsonSource_AREA_PATRIMONIAL69UNID121924073M_507 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AREA_PATRIMONIAL69UNID121924073M_539.addFeatures(features_AREA_PATRIMONIAL69UNID121924073M_539);
-var lyr_AREA_PATRIMONIAL69UNID121924073M_539 = new ol.layer.Vector({
+jsonSource_AREA_PATRIMONIAL69UNID121924073M_507.addFeatures(features_AREA_PATRIMONIAL69UNID121924073M_507);
+var lyr_AREA_PATRIMONIAL69UNID121924073M_507 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AREA_PATRIMONIAL69UNID121924073M_539, 
-                style: style_AREA_PATRIMONIAL69UNID121924073M_539,
+                source:jsonSource_AREA_PATRIMONIAL69UNID121924073M_507, 
+                style: style_AREA_PATRIMONIAL69UNID121924073M_507,
                 popuplayertitle: 'AREA_PATRIMONIAL (69 UNID. / 1.219.240,73 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/AREA_PATRIMONIAL69UNID121924073M_539.png" /> AREA_PATRIMONIAL (69 UNID. / 1.219.240,73 M²)'
+                title: '<img src="styles/legend/AREA_PATRIMONIAL69UNID121924073M_507.png" /> AREA_PATRIMONIAL (69 UNID. / 1.219.240,73 M²)'
             });
-var format_AREA_INSTITUCIONAL358UNID205918278M_540 = new ol.format.GeoJSON();
-var features_AREA_INSTITUCIONAL358UNID205918278M_540 = format_AREA_INSTITUCIONAL358UNID205918278M_540.readFeatures(json_AREA_INSTITUCIONAL358UNID205918278M_540, 
+var format_AREA_INSTITUCIONAL358UNID205918278M_508 = new ol.format.GeoJSON();
+var features_AREA_INSTITUCIONAL358UNID205918278M_508 = format_AREA_INSTITUCIONAL358UNID205918278M_508.readFeatures(json_AREA_INSTITUCIONAL358UNID205918278M_508, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AREA_INSTITUCIONAL358UNID205918278M_540 = new ol.source.Vector({
+var jsonSource_AREA_INSTITUCIONAL358UNID205918278M_508 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AREA_INSTITUCIONAL358UNID205918278M_540.addFeatures(features_AREA_INSTITUCIONAL358UNID205918278M_540);
-var lyr_AREA_INSTITUCIONAL358UNID205918278M_540 = new ol.layer.Vector({
+jsonSource_AREA_INSTITUCIONAL358UNID205918278M_508.addFeatures(features_AREA_INSTITUCIONAL358UNID205918278M_508);
+var lyr_AREA_INSTITUCIONAL358UNID205918278M_508 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AREA_INSTITUCIONAL358UNID205918278M_540, 
-                style: style_AREA_INSTITUCIONAL358UNID205918278M_540,
+                source:jsonSource_AREA_INSTITUCIONAL358UNID205918278M_508, 
+                style: style_AREA_INSTITUCIONAL358UNID205918278M_508,
                 popuplayertitle: 'AREA_INSTITUCIONAL (358 UNID. / 2.059.182,78 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/AREA_INSTITUCIONAL358UNID205918278M_540.png" /> AREA_INSTITUCIONAL (358 UNID. / 2.059.182,78 M²)'
+                title: '<img src="styles/legend/AREA_INSTITUCIONAL358UNID205918278M_508.png" /> AREA_INSTITUCIONAL (358 UNID. / 2.059.182,78 M²)'
             });
-var format_AREA_DE_USO_ESPECIAL280UNID271349968M_541 = new ol.format.GeoJSON();
-var features_AREA_DE_USO_ESPECIAL280UNID271349968M_541 = format_AREA_DE_USO_ESPECIAL280UNID271349968M_541.readFeatures(json_AREA_DE_USO_ESPECIAL280UNID271349968M_541, 
+var format_AREA_DE_USO_ESPECIAL280UNID271349968M_509 = new ol.format.GeoJSON();
+var features_AREA_DE_USO_ESPECIAL280UNID271349968M_509 = format_AREA_DE_USO_ESPECIAL280UNID271349968M_509.readFeatures(json_AREA_DE_USO_ESPECIAL280UNID271349968M_509, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_541 = new ol.source.Vector({
+var jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_509 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_541.addFeatures(features_AREA_DE_USO_ESPECIAL280UNID271349968M_541);
-var lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541 = new ol.layer.Vector({
+jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_509.addFeatures(features_AREA_DE_USO_ESPECIAL280UNID271349968M_509);
+var lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_541, 
-                style: style_AREA_DE_USO_ESPECIAL280UNID271349968M_541,
+                source:jsonSource_AREA_DE_USO_ESPECIAL280UNID271349968M_509, 
+                style: style_AREA_DE_USO_ESPECIAL280UNID271349968M_509,
                 popuplayertitle: 'AREA_DE_USO_ESPECIAL (280 UNID. / 2.713.499,68 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/AREA_DE_USO_ESPECIAL280UNID271349968M_541.png" /> AREA_DE_USO_ESPECIAL (280 UNID. / 2.713.499,68 M²)'
+                title: '<img src="styles/legend/AREA_DE_USO_ESPECIAL280UNID271349968M_509.png" /> AREA_DE_USO_ESPECIAL (280 UNID. / 2.713.499,68 M²)'
             });
-var format_APP149UNID223091507M_542 = new ol.format.GeoJSON();
-var features_APP149UNID223091507M_542 = format_APP149UNID223091507M_542.readFeatures(json_APP149UNID223091507M_542, 
+var format_APP149UNID223091507M_510 = new ol.format.GeoJSON();
+var features_APP149UNID223091507M_510 = format_APP149UNID223091507M_510.readFeatures(json_APP149UNID223091507M_510, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_APP149UNID223091507M_542 = new ol.source.Vector({
+var jsonSource_APP149UNID223091507M_510 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_APP149UNID223091507M_542.addFeatures(features_APP149UNID223091507M_542);
-var lyr_APP149UNID223091507M_542 = new ol.layer.Vector({
+jsonSource_APP149UNID223091507M_510.addFeatures(features_APP149UNID223091507M_510);
+var lyr_APP149UNID223091507M_510 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_APP149UNID223091507M_542, 
-                style: style_APP149UNID223091507M_542,
+                source:jsonSource_APP149UNID223091507M_510, 
+                style: style_APP149UNID223091507M_510,
                 popuplayertitle: 'APP (149 UNID. / 2.230.915,07 M²)',
                 interactive: true,
-                title: '<img src="styles/legend/APP149UNID223091507M_542.png" /> APP (149 UNID. / 2.230.915,07 M²)'
+                title: '<img src="styles/legend/APP149UNID223091507M_510.png" /> APP (149 UNID. / 2.230.915,07 M²)'
             });
-var format_TRPRL_CETESB_543 = new ol.format.GeoJSON();
-var features_TRPRL_CETESB_543 = format_TRPRL_CETESB_543.readFeatures(json_TRPRL_CETESB_543, 
+var format_TRPRL_CETESB_511 = new ol.format.GeoJSON();
+var features_TRPRL_CETESB_511 = format_TRPRL_CETESB_511.readFeatures(json_TRPRL_CETESB_511, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TRPRL_CETESB_543 = new ol.source.Vector({
+var jsonSource_TRPRL_CETESB_511 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TRPRL_CETESB_543.addFeatures(features_TRPRL_CETESB_543);
-var lyr_TRPRL_CETESB_543 = new ol.layer.Vector({
+jsonSource_TRPRL_CETESB_511.addFeatures(features_TRPRL_CETESB_511);
+var lyr_TRPRL_CETESB_511 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TRPRL_CETESB_543, 
-                style: style_TRPRL_CETESB_543,
+                source:jsonSource_TRPRL_CETESB_511, 
+                style: style_TRPRL_CETESB_511,
                 popuplayertitle: 'TRPRL_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/TRPRL_CETESB_543.png" /> TRPRL_CETESB'
+                title: '<img src="styles/legend/TRPRL_CETESB_511.png" /> TRPRL_CETESB'
             });
-var format_TRPRL_CETESB_544 = new ol.format.GeoJSON();
-var features_TRPRL_CETESB_544 = format_TRPRL_CETESB_544.readFeatures(json_TRPRL_CETESB_544, 
+var format_TRPRL_CETESB_512 = new ol.format.GeoJSON();
+var features_TRPRL_CETESB_512 = format_TRPRL_CETESB_512.readFeatures(json_TRPRL_CETESB_512, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TRPRL_CETESB_544 = new ol.source.Vector({
+var jsonSource_TRPRL_CETESB_512 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TRPRL_CETESB_544.addFeatures(features_TRPRL_CETESB_544);
-var lyr_TRPRL_CETESB_544 = new ol.layer.Vector({
+jsonSource_TRPRL_CETESB_512.addFeatures(features_TRPRL_CETESB_512);
+var lyr_TRPRL_CETESB_512 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TRPRL_CETESB_544, 
-                style: style_TRPRL_CETESB_544,
+                source:jsonSource_TRPRL_CETESB_512, 
+                style: style_TRPRL_CETESB_512,
                 popuplayertitle: 'TRPRL_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/TRPRL_CETESB_544.png" /> TRPRL_CETESB'
+                title: '<img src="styles/legend/TRPRL_CETESB_512.png" /> TRPRL_CETESB'
             });
-var format_TCRA_MUNICIPAL_545 = new ol.format.GeoJSON();
-var features_TCRA_MUNICIPAL_545 = format_TCRA_MUNICIPAL_545.readFeatures(json_TCRA_MUNICIPAL_545, 
+var format_TCRA_MUNICIPAL_513 = new ol.format.GeoJSON();
+var features_TCRA_MUNICIPAL_513 = format_TCRA_MUNICIPAL_513.readFeatures(json_TCRA_MUNICIPAL_513, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_MUNICIPAL_545 = new ol.source.Vector({
+var jsonSource_TCRA_MUNICIPAL_513 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_MUNICIPAL_545.addFeatures(features_TCRA_MUNICIPAL_545);
-var lyr_TCRA_MUNICIPAL_545 = new ol.layer.Vector({
+jsonSource_TCRA_MUNICIPAL_513.addFeatures(features_TCRA_MUNICIPAL_513);
+var lyr_TCRA_MUNICIPAL_513 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_MUNICIPAL_545, 
-                style: style_TCRA_MUNICIPAL_545,
+                source:jsonSource_TCRA_MUNICIPAL_513, 
+                style: style_TCRA_MUNICIPAL_513,
                 popuplayertitle: 'TCRA_MUNICIPAL',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_MUNICIPAL_545.png" /> TCRA_MUNICIPAL'
+                title: '<img src="styles/legend/TCRA_MUNICIPAL_513.png" /> TCRA_MUNICIPAL'
             });
-var format_TCRA_MUNICIPAL_546 = new ol.format.GeoJSON();
-var features_TCRA_MUNICIPAL_546 = format_TCRA_MUNICIPAL_546.readFeatures(json_TCRA_MUNICIPAL_546, 
+var format_TCRA_MUNICIPAL_514 = new ol.format.GeoJSON();
+var features_TCRA_MUNICIPAL_514 = format_TCRA_MUNICIPAL_514.readFeatures(json_TCRA_MUNICIPAL_514, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_MUNICIPAL_546 = new ol.source.Vector({
+var jsonSource_TCRA_MUNICIPAL_514 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_MUNICIPAL_546.addFeatures(features_TCRA_MUNICIPAL_546);
-var lyr_TCRA_MUNICIPAL_546 = new ol.layer.Vector({
+jsonSource_TCRA_MUNICIPAL_514.addFeatures(features_TCRA_MUNICIPAL_514);
+var lyr_TCRA_MUNICIPAL_514 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_MUNICIPAL_546, 
-                style: style_TCRA_MUNICIPAL_546,
+                source:jsonSource_TCRA_MUNICIPAL_514, 
+                style: style_TCRA_MUNICIPAL_514,
                 popuplayertitle: 'TCRA_MUNICIPAL',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_MUNICIPAL_546.png" /> TCRA_MUNICIPAL'
+                title: '<img src="styles/legend/TCRA_MUNICIPAL_514.png" /> TCRA_MUNICIPAL'
             });
-var format_TCRA_CETESB_PARCELAMENTO_547 = new ol.format.GeoJSON();
-var features_TCRA_CETESB_PARCELAMENTO_547 = format_TCRA_CETESB_PARCELAMENTO_547.readFeatures(json_TCRA_CETESB_PARCELAMENTO_547, 
+var format_TCRA_CETESB_PARCELAMENTO_515 = new ol.format.GeoJSON();
+var features_TCRA_CETESB_PARCELAMENTO_515 = format_TCRA_CETESB_PARCELAMENTO_515.readFeatures(json_TCRA_CETESB_PARCELAMENTO_515, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_CETESB_PARCELAMENTO_547 = new ol.source.Vector({
+var jsonSource_TCRA_CETESB_PARCELAMENTO_515 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_CETESB_PARCELAMENTO_547.addFeatures(features_TCRA_CETESB_PARCELAMENTO_547);
-var lyr_TCRA_CETESB_PARCELAMENTO_547 = new ol.layer.Vector({
+jsonSource_TCRA_CETESB_PARCELAMENTO_515.addFeatures(features_TCRA_CETESB_PARCELAMENTO_515);
+var lyr_TCRA_CETESB_PARCELAMENTO_515 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_CETESB_PARCELAMENTO_547, 
-                style: style_TCRA_CETESB_PARCELAMENTO_547,
+                source:jsonSource_TCRA_CETESB_PARCELAMENTO_515, 
+                style: style_TCRA_CETESB_PARCELAMENTO_515,
                 popuplayertitle: 'TCRA_CETESB_PARCELAMENTO',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_CETESB_PARCELAMENTO_547.png" /> TCRA_CETESB_PARCELAMENTO'
+                title: '<img src="styles/legend/TCRA_CETESB_PARCELAMENTO_515.png" /> TCRA_CETESB_PARCELAMENTO'
             });
-var format_TCRA_CETESB_PARCELAMENTO_548 = new ol.format.GeoJSON();
-var features_TCRA_CETESB_PARCELAMENTO_548 = format_TCRA_CETESB_PARCELAMENTO_548.readFeatures(json_TCRA_CETESB_PARCELAMENTO_548, 
+var format_TCRA_CETESB_PARCELAMENTO_516 = new ol.format.GeoJSON();
+var features_TCRA_CETESB_PARCELAMENTO_516 = format_TCRA_CETESB_PARCELAMENTO_516.readFeatures(json_TCRA_CETESB_PARCELAMENTO_516, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_CETESB_PARCELAMENTO_548 = new ol.source.Vector({
+var jsonSource_TCRA_CETESB_PARCELAMENTO_516 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_CETESB_PARCELAMENTO_548.addFeatures(features_TCRA_CETESB_PARCELAMENTO_548);
-var lyr_TCRA_CETESB_PARCELAMENTO_548 = new ol.layer.Vector({
+jsonSource_TCRA_CETESB_PARCELAMENTO_516.addFeatures(features_TCRA_CETESB_PARCELAMENTO_516);
+var lyr_TCRA_CETESB_PARCELAMENTO_516 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_CETESB_PARCELAMENTO_548, 
-                style: style_TCRA_CETESB_PARCELAMENTO_548,
+                source:jsonSource_TCRA_CETESB_PARCELAMENTO_516, 
+                style: style_TCRA_CETESB_PARCELAMENTO_516,
                 popuplayertitle: 'TCRA_CETESB_PARCELAMENTO',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_CETESB_PARCELAMENTO_548.png" /> TCRA_CETESB_PARCELAMENTO'
+                title: '<img src="styles/legend/TCRA_CETESB_PARCELAMENTO_516.png" /> TCRA_CETESB_PARCELAMENTO'
             });
-var format_TCRA_CETESB_549 = new ol.format.GeoJSON();
-var features_TCRA_CETESB_549 = format_TCRA_CETESB_549.readFeatures(json_TCRA_CETESB_549, 
+var format_TCRA_CETESB_517 = new ol.format.GeoJSON();
+var features_TCRA_CETESB_517 = format_TCRA_CETESB_517.readFeatures(json_TCRA_CETESB_517, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_CETESB_549 = new ol.source.Vector({
+var jsonSource_TCRA_CETESB_517 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_CETESB_549.addFeatures(features_TCRA_CETESB_549);
-var lyr_TCRA_CETESB_549 = new ol.layer.Vector({
+jsonSource_TCRA_CETESB_517.addFeatures(features_TCRA_CETESB_517);
+var lyr_TCRA_CETESB_517 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_CETESB_549, 
-                style: style_TCRA_CETESB_549,
+                source:jsonSource_TCRA_CETESB_517, 
+                style: style_TCRA_CETESB_517,
                 popuplayertitle: 'TCRA_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_CETESB_549.png" /> TCRA_CETESB'
+                title: '<img src="styles/legend/TCRA_CETESB_517.png" /> TCRA_CETESB'
             });
-var format_TCRA_CETESB_550 = new ol.format.GeoJSON();
-var features_TCRA_CETESB_550 = format_TCRA_CETESB_550.readFeatures(json_TCRA_CETESB_550, 
+var format_TCRA_CETESB_518 = new ol.format.GeoJSON();
+var features_TCRA_CETESB_518 = format_TCRA_CETESB_518.readFeatures(json_TCRA_CETESB_518, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TCRA_CETESB_550 = new ol.source.Vector({
+var jsonSource_TCRA_CETESB_518 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TCRA_CETESB_550.addFeatures(features_TCRA_CETESB_550);
-var lyr_TCRA_CETESB_550 = new ol.layer.Vector({
+jsonSource_TCRA_CETESB_518.addFeatures(features_TCRA_CETESB_518);
+var lyr_TCRA_CETESB_518 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TCRA_CETESB_550, 
-                style: style_TCRA_CETESB_550,
+                source:jsonSource_TCRA_CETESB_518, 
+                style: style_TCRA_CETESB_518,
                 popuplayertitle: 'TCRA_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/TCRA_CETESB_550.png" /> TCRA_CETESB'
+                title: '<img src="styles/legend/TCRA_CETESB_518.png" /> TCRA_CETESB'
             });
-var format_TAC_MP_551 = new ol.format.GeoJSON();
-var features_TAC_MP_551 = format_TAC_MP_551.readFeatures(json_TAC_MP_551, 
+var format_TAC_MP_519 = new ol.format.GeoJSON();
+var features_TAC_MP_519 = format_TAC_MP_519.readFeatures(json_TAC_MP_519, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TAC_MP_551 = new ol.source.Vector({
+var jsonSource_TAC_MP_519 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TAC_MP_551.addFeatures(features_TAC_MP_551);
-var lyr_TAC_MP_551 = new ol.layer.Vector({
+jsonSource_TAC_MP_519.addFeatures(features_TAC_MP_519);
+var lyr_TAC_MP_519 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TAC_MP_551, 
-                style: style_TAC_MP_551,
+                source:jsonSource_TAC_MP_519, 
+                style: style_TAC_MP_519,
                 popuplayertitle: 'TAC_MP',
                 interactive: true,
-                title: '<img src="styles/legend/TAC_MP_551.png" /> TAC_MP'
+                title: '<img src="styles/legend/TAC_MP_519.png" /> TAC_MP'
             });
-var format_TAC_MP_552 = new ol.format.GeoJSON();
-var features_TAC_MP_552 = format_TAC_MP_552.readFeatures(json_TAC_MP_552, 
+var format_TAC_MP_520 = new ol.format.GeoJSON();
+var features_TAC_MP_520 = format_TAC_MP_520.readFeatures(json_TAC_MP_520, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_TAC_MP_552 = new ol.source.Vector({
+var jsonSource_TAC_MP_520 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TAC_MP_552.addFeatures(features_TAC_MP_552);
-var lyr_TAC_MP_552 = new ol.layer.Vector({
+jsonSource_TAC_MP_520.addFeatures(features_TAC_MP_520);
+var lyr_TAC_MP_520 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_TAC_MP_552, 
-                style: style_TAC_MP_552,
+                source:jsonSource_TAC_MP_520, 
+                style: style_TAC_MP_520,
                 popuplayertitle: 'TAC_MP',
                 interactive: true,
-                title: '<img src="styles/legend/TAC_MP_552.png" /> TAC_MP'
+                title: '<img src="styles/legend/TAC_MP_520.png" /> TAC_MP'
             });
-var format_PLANTIO_VOLUNTARIO_553 = new ol.format.GeoJSON();
-var features_PLANTIO_VOLUNTARIO_553 = format_PLANTIO_VOLUNTARIO_553.readFeatures(json_PLANTIO_VOLUNTARIO_553, 
+var format_PLANTIO_VOLUNTARIO_521 = new ol.format.GeoJSON();
+var features_PLANTIO_VOLUNTARIO_521 = format_PLANTIO_VOLUNTARIO_521.readFeatures(json_PLANTIO_VOLUNTARIO_521, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_PLANTIO_VOLUNTARIO_553 = new ol.source.Vector({
+var jsonSource_PLANTIO_VOLUNTARIO_521 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_PLANTIO_VOLUNTARIO_553.addFeatures(features_PLANTIO_VOLUNTARIO_553);
-var lyr_PLANTIO_VOLUNTARIO_553 = new ol.layer.Vector({
+jsonSource_PLANTIO_VOLUNTARIO_521.addFeatures(features_PLANTIO_VOLUNTARIO_521);
+var lyr_PLANTIO_VOLUNTARIO_521 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_PLANTIO_VOLUNTARIO_553, 
-                style: style_PLANTIO_VOLUNTARIO_553,
+                source:jsonSource_PLANTIO_VOLUNTARIO_521, 
+                style: style_PLANTIO_VOLUNTARIO_521,
                 popuplayertitle: 'PLANTIO_VOLUNTARIO',
                 interactive: true,
-                title: '<img src="styles/legend/PLANTIO_VOLUNTARIO_553.png" /> PLANTIO_VOLUNTARIO'
+                title: '<img src="styles/legend/PLANTIO_VOLUNTARIO_521.png" /> PLANTIO_VOLUNTARIO'
             });
-var format_PLANTIO_VOLUNTARIO_554 = new ol.format.GeoJSON();
-var features_PLANTIO_VOLUNTARIO_554 = format_PLANTIO_VOLUNTARIO_554.readFeatures(json_PLANTIO_VOLUNTARIO_554, 
+var format_PLANTIO_VOLUNTARIO_522 = new ol.format.GeoJSON();
+var features_PLANTIO_VOLUNTARIO_522 = format_PLANTIO_VOLUNTARIO_522.readFeatures(json_PLANTIO_VOLUNTARIO_522, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_PLANTIO_VOLUNTARIO_554 = new ol.source.Vector({
+var jsonSource_PLANTIO_VOLUNTARIO_522 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_PLANTIO_VOLUNTARIO_554.addFeatures(features_PLANTIO_VOLUNTARIO_554);
-var lyr_PLANTIO_VOLUNTARIO_554 = new ol.layer.Vector({
+jsonSource_PLANTIO_VOLUNTARIO_522.addFeatures(features_PLANTIO_VOLUNTARIO_522);
+var lyr_PLANTIO_VOLUNTARIO_522 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_PLANTIO_VOLUNTARIO_554, 
-                style: style_PLANTIO_VOLUNTARIO_554,
+                source:jsonSource_PLANTIO_VOLUNTARIO_522, 
+                style: style_PLANTIO_VOLUNTARIO_522,
                 popuplayertitle: 'PLANTIO_VOLUNTARIO',
                 interactive: true,
-                title: '<img src="styles/legend/PLANTIO_VOLUNTARIO_554.png" /> PLANTIO_VOLUNTARIO'
+                title: '<img src="styles/legend/PLANTIO_VOLUNTARIO_522.png" /> PLANTIO_VOLUNTARIO'
             });
-var format_ANUENCIA_555 = new ol.format.GeoJSON();
-var features_ANUENCIA_555 = format_ANUENCIA_555.readFeatures(json_ANUENCIA_555, 
+var format_ANUENCIA_523 = new ol.format.GeoJSON();
+var features_ANUENCIA_523 = format_ANUENCIA_523.readFeatures(json_ANUENCIA_523, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ANUENCIA_555 = new ol.source.Vector({
+var jsonSource_ANUENCIA_523 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ANUENCIA_555.addFeatures(features_ANUENCIA_555);
-var lyr_ANUENCIA_555 = new ol.layer.Vector({
+jsonSource_ANUENCIA_523.addFeatures(features_ANUENCIA_523);
+var lyr_ANUENCIA_523 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ANUENCIA_555, 
-                style: style_ANUENCIA_555,
+                source:jsonSource_ANUENCIA_523, 
+                style: style_ANUENCIA_523,
                 popuplayertitle: 'ANUENCIA',
                 interactive: true,
-                title: '<img src="styles/legend/ANUENCIA_555.png" /> ANUENCIA'
+                title: '<img src="styles/legend/ANUENCIA_523.png" /> ANUENCIA'
             });
-var format_ANUENCIA_556 = new ol.format.GeoJSON();
-var features_ANUENCIA_556 = format_ANUENCIA_556.readFeatures(json_ANUENCIA_556, 
+var format_ANUENCIA_524 = new ol.format.GeoJSON();
+var features_ANUENCIA_524 = format_ANUENCIA_524.readFeatures(json_ANUENCIA_524, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ANUENCIA_556 = new ol.source.Vector({
+var jsonSource_ANUENCIA_524 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ANUENCIA_556.addFeatures(features_ANUENCIA_556);
-var lyr_ANUENCIA_556 = new ol.layer.Vector({
+jsonSource_ANUENCIA_524.addFeatures(features_ANUENCIA_524);
+var lyr_ANUENCIA_524 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ANUENCIA_556, 
-                style: style_ANUENCIA_556,
+                source:jsonSource_ANUENCIA_524, 
+                style: style_ANUENCIA_524,
                 popuplayertitle: 'ANUENCIA',
                 interactive: true,
-                title: '<img src="styles/legend/ANUENCIA_556.png" /> ANUENCIA'
+                title: '<img src="styles/legend/ANUENCIA_524.png" /> ANUENCIA'
             });
-var format_AIIPA_CETESB_557 = new ol.format.GeoJSON();
-var features_AIIPA_CETESB_557 = format_AIIPA_CETESB_557.readFeatures(json_AIIPA_CETESB_557, 
+var format_AIIPA_CETESB_525 = new ol.format.GeoJSON();
+var features_AIIPA_CETESB_525 = format_AIIPA_CETESB_525.readFeatures(json_AIIPA_CETESB_525, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AIIPA_CETESB_557 = new ol.source.Vector({
+var jsonSource_AIIPA_CETESB_525 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AIIPA_CETESB_557.addFeatures(features_AIIPA_CETESB_557);
-var lyr_AIIPA_CETESB_557 = new ol.layer.Vector({
+jsonSource_AIIPA_CETESB_525.addFeatures(features_AIIPA_CETESB_525);
+var lyr_AIIPA_CETESB_525 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AIIPA_CETESB_557, 
-                style: style_AIIPA_CETESB_557,
+                source:jsonSource_AIIPA_CETESB_525, 
+                style: style_AIIPA_CETESB_525,
                 popuplayertitle: 'AIIPA_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/AIIPA_CETESB_557.png" /> AIIPA_CETESB'
+                title: '<img src="styles/legend/AIIPA_CETESB_525.png" /> AIIPA_CETESB'
             });
-var format_AIIPA_CETESB_558 = new ol.format.GeoJSON();
-var features_AIIPA_CETESB_558 = format_AIIPA_CETESB_558.readFeatures(json_AIIPA_CETESB_558, 
+var format_AIIPA_CETESB_526 = new ol.format.GeoJSON();
+var features_AIIPA_CETESB_526 = format_AIIPA_CETESB_526.readFeatures(json_AIIPA_CETESB_526, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_AIIPA_CETESB_558 = new ol.source.Vector({
+var jsonSource_AIIPA_CETESB_526 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_AIIPA_CETESB_558.addFeatures(features_AIIPA_CETESB_558);
-var lyr_AIIPA_CETESB_558 = new ol.layer.Vector({
+jsonSource_AIIPA_CETESB_526.addFeatures(features_AIIPA_CETESB_526);
+var lyr_AIIPA_CETESB_526 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_AIIPA_CETESB_558, 
-                style: style_AIIPA_CETESB_558,
+                source:jsonSource_AIIPA_CETESB_526, 
+                style: style_AIIPA_CETESB_526,
                 popuplayertitle: 'AIIPA_CETESB',
                 interactive: true,
-                title: '<img src="styles/legend/AIIPA_CETESB_558.png" /> AIIPA_CETESB'
+                title: '<img src="styles/legend/AIIPA_CETESB_526.png" /> AIIPA_CETESB'
             });
-var format_ACAO_CIVIL_PUBLICA_559 = new ol.format.GeoJSON();
-var features_ACAO_CIVIL_PUBLICA_559 = format_ACAO_CIVIL_PUBLICA_559.readFeatures(json_ACAO_CIVIL_PUBLICA_559, 
+var format_ACAO_CIVIL_PUBLICA_527 = new ol.format.GeoJSON();
+var features_ACAO_CIVIL_PUBLICA_527 = format_ACAO_CIVIL_PUBLICA_527.readFeatures(json_ACAO_CIVIL_PUBLICA_527, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ACAO_CIVIL_PUBLICA_559 = new ol.source.Vector({
+var jsonSource_ACAO_CIVIL_PUBLICA_527 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ACAO_CIVIL_PUBLICA_559.addFeatures(features_ACAO_CIVIL_PUBLICA_559);
-var lyr_ACAO_CIVIL_PUBLICA_559 = new ol.layer.Vector({
+jsonSource_ACAO_CIVIL_PUBLICA_527.addFeatures(features_ACAO_CIVIL_PUBLICA_527);
+var lyr_ACAO_CIVIL_PUBLICA_527 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ACAO_CIVIL_PUBLICA_559, 
-                style: style_ACAO_CIVIL_PUBLICA_559,
+                source:jsonSource_ACAO_CIVIL_PUBLICA_527, 
+                style: style_ACAO_CIVIL_PUBLICA_527,
                 popuplayertitle: 'ACAO_CIVIL_PUBLICA',
                 interactive: true,
-                title: '<img src="styles/legend/ACAO_CIVIL_PUBLICA_559.png" /> ACAO_CIVIL_PUBLICA'
+                title: '<img src="styles/legend/ACAO_CIVIL_PUBLICA_527.png" /> ACAO_CIVIL_PUBLICA'
             });
-var format_ACAO_CIVIL_PUBLICA_560 = new ol.format.GeoJSON();
-var features_ACAO_CIVIL_PUBLICA_560 = format_ACAO_CIVIL_PUBLICA_560.readFeatures(json_ACAO_CIVIL_PUBLICA_560, 
+var format_ACAO_CIVIL_PUBLICA_528 = new ol.format.GeoJSON();
+var features_ACAO_CIVIL_PUBLICA_528 = format_ACAO_CIVIL_PUBLICA_528.readFeatures(json_ACAO_CIVIL_PUBLICA_528, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:31983'});
-var jsonSource_ACAO_CIVIL_PUBLICA_560 = new ol.source.Vector({
+var jsonSource_ACAO_CIVIL_PUBLICA_528 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_ACAO_CIVIL_PUBLICA_560.addFeatures(features_ACAO_CIVIL_PUBLICA_560);
-var lyr_ACAO_CIVIL_PUBLICA_560 = new ol.layer.Vector({
+jsonSource_ACAO_CIVIL_PUBLICA_528.addFeatures(features_ACAO_CIVIL_PUBLICA_528);
+var lyr_ACAO_CIVIL_PUBLICA_528 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_ACAO_CIVIL_PUBLICA_560, 
-                style: style_ACAO_CIVIL_PUBLICA_560,
+                source:jsonSource_ACAO_CIVIL_PUBLICA_528, 
+                style: style_ACAO_CIVIL_PUBLICA_528,
                 popuplayertitle: 'ACAO_CIVIL_PUBLICA',
                 interactive: true,
-                title: '<img src="styles/legend/ACAO_CIVIL_PUBLICA_560.png" /> ACAO_CIVIL_PUBLICA'
+                title: '<img src="styles/legend/ACAO_CIVIL_PUBLICA_528.png" /> ACAO_CIVIL_PUBLICA'
             });
 var group_AREAS_DE_COMPENSACAO_AMBIENTAL = new ol.layer.Group({
-                                layers: [lyr_TRPRL_CETESB_543,lyr_TRPRL_CETESB_544,lyr_TCRA_MUNICIPAL_545,lyr_TCRA_MUNICIPAL_546,lyr_TCRA_CETESB_PARCELAMENTO_547,lyr_TCRA_CETESB_PARCELAMENTO_548,lyr_TCRA_CETESB_549,lyr_TCRA_CETESB_550,lyr_TAC_MP_551,lyr_TAC_MP_552,lyr_PLANTIO_VOLUNTARIO_553,lyr_PLANTIO_VOLUNTARIO_554,lyr_ANUENCIA_555,lyr_ANUENCIA_556,lyr_AIIPA_CETESB_557,lyr_AIIPA_CETESB_558,lyr_ACAO_CIVIL_PUBLICA_559,lyr_ACAO_CIVIL_PUBLICA_560,],
+                                layers: [lyr_TRPRL_CETESB_511,lyr_TRPRL_CETESB_512,lyr_TCRA_MUNICIPAL_513,lyr_TCRA_MUNICIPAL_514,lyr_TCRA_CETESB_PARCELAMENTO_515,lyr_TCRA_CETESB_PARCELAMENTO_516,lyr_TCRA_CETESB_517,lyr_TCRA_CETESB_518,lyr_TAC_MP_519,lyr_TAC_MP_520,lyr_PLANTIO_VOLUNTARIO_521,lyr_PLANTIO_VOLUNTARIO_522,lyr_ANUENCIA_523,lyr_ANUENCIA_524,lyr_AIIPA_CETESB_525,lyr_AIIPA_CETESB_526,lyr_ACAO_CIVIL_PUBLICA_527,lyr_ACAO_CIVIL_PUBLICA_528,],
                                 fold: 'close',
                                 title: 'AREAS_DE_COMPENSACAO_AMBIENTAL'});
 var group_AREAS_PUBLICAS = new ol.layer.Group({
-                                layers: [lyr_SOBRA_DE_AREA2UNID79919M_522,lyr_LOTEAMENTO_FECHADO150UNID70793681M_523,lyr_LOTE_EMDEF10UNID218783M_524,lyr_LOTE_EMDEF_525,lyr_LOTE_COM_EDIFICACAO20UNID508062M_526,lyr_LOTE_COM_EDIFICACAO_527,lyr_LOTE252UNID7530210M_528,lyr_LOTE_529,lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530,lyr_LEILAO_PROCESSO_7954202537_531,lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532,lyr_LEILAO_PROCESSO_26525202569_533,lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534,lyr_LEILAO_PROCESSO_21986202545_535,lyr_LEILAO_HOMOLOGADO4UNID334770M_536,lyr_LEILAO_HOMOLOGADO_537,lyr_AREA_VERDE2019UNID845340924M_538,lyr_AREA_PATRIMONIAL69UNID121924073M_539,lyr_AREA_INSTITUCIONAL358UNID205918278M_540,lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541,lyr_APP149UNID223091507M_542,],
+                                layers: [lyr_SOBRA_DE_AREA2UNID79919M_490,lyr_LOTEAMENTO_FECHADO150UNID70793681M_491,lyr_LOTE_EMDEF10UNID218783M_492,lyr_LOTE_EMDEF_493,lyr_LOTE_COM_EDIFICACAO20UNID508062M_494,lyr_LOTE_COM_EDIFICACAO_495,lyr_LOTE252UNID7530210M_496,lyr_LOTE_497,lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498,lyr_LEILAO_PROCESSO_7954202537_499,lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500,lyr_LEILAO_PROCESSO_26525202569_501,lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502,lyr_LEILAO_PROCESSO_21986202545_503,lyr_LEILAO_HOMOLOGADO4UNID334770M_504,lyr_LEILAO_HOMOLOGADO_505,lyr_AREA_VERDE2019UNID845340924M_506,lyr_AREA_PATRIMONIAL69UNID121924073M_507,lyr_AREA_INSTITUCIONAL358UNID205918278M_508,lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509,lyr_APP149UNID223091507M_510,],
                                 fold: 'close',
                                 title: 'AREAS_PUBLICAS'});
-var group_CADASTRO_DA_ILUMINACAO_PUBLICA = new ol.layer.Group({
-                                layers: [lyr_IP_ILUMINACAO_PUBLICA_521,],
-                                fold: 'close',
-                                title: 'CADASTRO_DA_ILUMINACAO_PUBLICA'});
-var group_CADASTRO_DA_REDE_DE_AGUA = new ol.layer.Group({
-                                layers: [lyr_ZONAPRESSAO_500,lyr_ABASTECIMENTO_501,lyr_A_REDE_EXIST_2_502,lyr_A_REDE_EXIST_1_503,lyr_A_REDE_ABAND_504,lyr_A_ELEMENTO_2_9_505,lyr_A_ELEMENTO_2_8_506,lyr_A_ELEMENTO_2_7_507,lyr_A_ELEMENTO_2_6_508,lyr_A_ELEMENTO_2_5_509,lyr_A_ELEMENTO_2_4_510,lyr_A_ELEMENTO_2_3_511,lyr_A_ELEMENTO_2_2_512,lyr_A_ELEMENTO_2_1_513,lyr_A_ELEMENTO_1_4_514,lyr_A_ELEMENTO_1_3_515,lyr_A_ELEMENTO_1_2_516,lyr_A_ELEMENTO_1_1_517,lyr_A_ADU_PROJ_518,lyr_A_ADU_EXIST_519,lyr_A_ADU_ABAND_520,],
-                                fold: 'close',
-                                title: 'CADASTRO_DA_REDE_DE_AGUA'});
-var group_CADASTRO_DA_REDE_DE_ESGOTO = new ol.layer.Group({
-                                layers: [lyr_S_S_2_490,lyr_S_S_1_491,lyr_S_C_492,lyr_R_R_493,lyr_R_ID_494,lyr_R_I_495,lyr_R_ED_496,lyr_R_E_497,lyr_R_CD_498,lyr_R_C_499,],
-                                fold: 'close',
-                                title: 'CADASTRO_DA_REDE_DE_ESGOTO'});
 var group_CAR = new ol.layer.Group({
                                 layers: [lyr_CAR_RESERVA_LEGAL_FRANCA_488,lyr_CAR_AREA_IMOVEL_489,],
                                 fold: 'close',
@@ -9920,8 +9428,8 @@ var group_ZONA_CARTOGRAFICA = new ol.layer.Group({
                                 fold: 'close',
                                 title: 'ZONA_CARTOGRAFICA'});
 
-lyr_GoogleMaps_0.setVisible(false);lyr_GoogleSatelliteHybrid_1.setVisible(false);lyr_GoogleSatellite_2.setVisible(true);lyr_LIMITE_MUNICIPAL_3.setVisible(true);lyr_BACIA_RIO_CANOAS_LC_432_2024_4.setVisible(false);lyr_BACIA_RIO_CANOAS_LC_100_2006_5.setVisible(false);lyr_BACIA_RIBEIRAO_DA_ONCA_6.setVisible(false);lyr_ARO_REMANESCENTES_FLORESTAIS_7.setVisible(false);lyr_ARO_FAIXA_DE_CUESTAS_8.setVisible(false);lyr_ARO_AREA_DE_AMORTECIMENTO_9.setVisible(false);lyr_ARO_APP_10.setVisible(false);lyr_ARA_INCONGRUENCIAS_EM_APP_11.setVisible(false);lyr_ARA_ETE_LAGOAS_12.setVisible(false);lyr_ARA_ATERROS_13.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_3_14.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_2_15.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_1_16.setVisible(false);lyr_AOD_AUS_FASE_2_17.setVisible(false);lyr_AOD_AUS_FASE_1_18.setVisible(false);lyr_AOD_AREA_URBANA_CONSOLIDADA_19.setVisible(false);lyr_SUB_MACROZONA_DE_OCUPACAO_RESTRITA_20.setVisible(false);lyr_SUB_MACROZONA_DE_OCUPACAO_PREFERENCIAL_21.setVisible(false);lyr_SUB_MACROZONA_DE_EXPANSAO_URBANA_22.setVisible(false);lyr_MACROZONA_DO_RIO_CANOAS_23.setVisible(false);lyr_EXPANSAO_URBANA_LC_324_2019_24.setVisible(false);lyr_EXPANSAO_URBANA_LC_235_2013_25.setVisible(false);lyr_EXPANSAO_URBANA_LC_140_2009_26.setVisible(false);lyr_EXPANSAO_URBANA_LC_050_2003_27.setVisible(false);lyr_AREAS_DAS_BACIAS_DOS_RIOS_CANOAS_E_POUSO_ALEGRE_28.setVisible(false);lyr_AREA_ESPECIAL_RESIDENCIAIS_UNIFAMILIARES_29.setVisible(false);lyr_AREA_ESPECIAL_LAZER_INTERESSE_TURISTICO_E_CULTURA_30.setVisible(false);lyr_AREA_ESPECIAL_INDUSTRIAL_E_LOGISTICA_31.setVisible(false);lyr_AREA_ESPECIAL_DE_INTERESSE_SOCIAL_32.setVisible(false);lyr_ARTERIS_33.setVisible(false);lyr_ZONA_SUL_VIA_EXPRESSA_EXISTENTE_34.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_VIA_PARQUE_35.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_COLETORA_36.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_AVENIDA_37.setVisible(false);lyr_ZONA_SUL_AVENIDA_EXISTENTE_38.setVisible(false);lyr_SISTEMA_VIARIO_PRINCIPAL_39.setVisible(false);lyr_RODOVIAS_VIAS_ARTERIAIS_40.setVisible(false);lyr_RODOVIAS_41.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SPA_397_334_42.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SP_345_2_43.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SP_334_2_44.setVisible(false);lyr_EXPANSAO_DO_SISTEMA_VIARIO_45.setVisible(false);lyr_VIGILANCIA_EM_SAUDE5UNID_46.setVisible(false);lyr_UNIDADE_DE_URGENCIA_E_EMERGENCIA8UNID_47.setVisible(false);lyr_SERVICO_DE_ESPECIALIDADES_DIAGNOSTICO14UNID_48.setVisible(false);lyr_GESTAO_ADMINISTRATIVO3UNID_49.setVisible(false);lyr_ATENCAO_PRIMARIA24UNID_50.setVisible(false);lyr_TEATRO2UNID_51.setVisible(false);lyr_SECRETARIA1UNID_52.setVisible(false);lyr_QUADRA3UNID_53.setVisible(false);lyr_PRACA2UNID_54.setVisible(false);lyr_PISTA1UNID_55.setVisible(false);lyr_PISCINA1UNID_56.setVisible(false);lyr_PINACOTECA1UNID_57.setVisible(false);lyr_PAVILHAO1UNID_58.setVisible(false);lyr_PARQUE2UNID_59.setVisible(false);lyr_MUSEU2UNID_60.setVisible(false);lyr_GINASIO5UNID_61.setVisible(false);lyr_ESTADIO1UNID_62.setVisible(false);lyr_CONJUNTO4UNID_63.setVisible(false);lyr_CEPEL12UNID_64.setVisible(false);lyr_CENTRO4UNID_65.setVisible(false);lyr_CASA1UNID_66.setVisible(false);lyr_CAMPO26UNID_67.setVisible(false);lyr_BIBLIOTECA1UNID_68.setVisible(false);lyr_ARENA3UNID_69.setVisible(false);lyr_UNIVERSIDADE_ABERTA_DO_BRASIL1UNID_70.setVisible(false);lyr_SETOR_DE_MERENDA1UNID_71.setVisible(false);lyr_SECRETARIA_DE_EDUCACAO1UNID_72.setVisible(false);lyr_ESPACO_DE_DIFUSAO_CIENTIFICA1UNID_73.setVisible(false);lyr_ENSINO_FUNDAMENTAL3UNID_74.setVisible(false);lyr_EJA3UNID_75.setVisible(false);lyr_ED_INFANTIL_ENS_FUNDAMENTAL39UNID_76.setVisible(false);lyr_EDUCACAO_INFANTIL9UNID_77.setVisible(false);lyr_CRECHE_PRE_ESCOLA45UNID_78.setVisible(false);lyr_CRECHE35UNID_79.setVisible(false);lyr_CENTRO_DE_EDUCACAO_INTEGRADA1UNID_80.setVisible(false);lyr_ALMOCHARIFADO_EDUCACAO1UNID_81.setVisible(false);lyr_ALFABETIZACAO_DE_JOVENS_E_ADULTOS15UNID_82.setVisible(false);lyr_FAIXA_DE_MANUTENCAO_PERIODICA_83.setVisible(false);lyr_RODOVIAS_MUNICIPAIS_84.setVisible(false);lyr_RODOVIAS_ESTADUAIS_85.setVisible(false);lyr_ESTRADAS_RURAIS_MUNICIPAIS_86.setVisible(false);lyr_REGULARIZADO_87.setVisible(false);lyr_REGULARIZADO9UNID_88.setVisible(false);lyr_IRREGULAR_89.setVisible(false);lyr_IRREGULAR200UNID_90.setVisible(false);lyr_UBS_PROLONGAMENTO_ANGELA_ROSA_91.setVisible(false);lyr_REFORMA_COLEGIO_CHAMPAGNAT_92.setVisible(false);lyr_REFORMA_BARRACAO_GINASTICA_RITIMICA_EARTITI_93.setVisible(false);lyr_REFORMA_ANTIGO_NGA_94.setVisible(false);lyr_PISTA_DE_KART_95.setVisible(false);lyr_PAVIM_COLEGIO_AGRICOLA_96.setVisible(false);lyr_PARQUE_RAIZES_DO_AMOR_97.setVisible(false);lyr_PARQUE_LUPERCIO_TAVEIRA_98.setVisible(false);lyr_FUSSOL_99.setVisible(false);lyr_FRANCAL_100.setVisible(false);lyr_ESCOLA_LEPORACE_ANTIGO_5_DP_101.setVisible(false);lyr_EMEI_PROF_MARIA_DE_LOURDES_PELIZARIO_102.setVisible(false);lyr_EMEI_IZAURA_CUNHA_NUNES_103.setVisible(false);lyr_EMEB_PROF_WILSON_SCARABUCCI_104.setVisible(false);lyr_EMEB_PROF_ALDO_PRATA_105.setVisible(false);lyr_EMEB_FREI_GERMANO_106.setVisible(false);lyr_DRENAGEM_RUA_MARIO_MARTINS_107.setVisible(false);lyr_DRENAGEM_DOM_PEDRO_108.setVisible(false);lyr_DRENAGEM_AV_WILLIAN_AZZUZ_109.setVisible(false);lyr_CRECHE_JARDIM_IPANEMA_110.setVisible(false);lyr_CRECHE_FONTE_DE_LUZ_II_111.setVisible(false);lyr_CEPEL_CITY_PETROPOLIS_112.setVisible(false);lyr_CANIL_GATIL_113.setVisible(false);lyr_CALCADA_DR_WILLIAN_114.setVisible(false);lyr_ARENA_LAZER_JD_PORTINARI_115.setVisible(false);lyr_ARENA_DE_LAZER_VERA_CRUZ_116.setVisible(false);lyr_ARENA_DE_LAZER_JARDIM_AEPORTO_I_117.setVisible(false);lyr_PROJETOS_PUBLICOS_118.setVisible(false);lyr_PROG_ADOTE_UMA_PRACA357UNID34372191M_119.setVisible(false);lyr_RESPONSAVEL_EGNALDO197UNID19044768M_120.setVisible(false);lyr_RESPONSAVEL_DILU160UNID16466132M_121.setVisible(false);lyr_IMOVEL_PUBLICO130UNID_122.setVisible(false);lyr_IMOVEL_PRIVADO_URBANO102UNID_123.setVisible(false);lyr_IMOVEL_PRIVADO_URBANO102UNID_124.setVisible(false);lyr_IMOVEL_PRIVADO_RURAL1UNID_125.setVisible(false);lyr_IMOVEL_PRIVADO_RURAL1UNID_126.setVisible(false);lyr_PARQUE_DOS_TRABALHADORES_127.setVisible(false);lyr_PARQUE_DOS_TRABALHADORES_128.setVisible(false);lyr_PARQUE_DE_EXPOSICOES_FERNANDO_COSTA_129.setVisible(false);lyr_PARQUE_DE_EXPOSICOES_FERNANDO_COSTA_130.setVisible(false);lyr_PARQUE_CAXAMBU_131.setVisible(false);lyr_PARQUE_CAXAMBU_132.setVisible(false);lyr_PARQUE_AMBIENTAL_SEBASTIAO_ALVES_BRANQUINHO_133.setVisible(false);lyr_PARQUE_AMBIENTAL_SEBASTIAO_ALVES_BRANQUINHO_134.setVisible(false);lyr_PARQUE_AMBIENTAL_LUPERCIO_TAVEIRA_135.setVisible(false);lyr_PARQUE_AMBIENTAL_LUPERCIO_TAVEIRA_136.setVisible(false);lyr_JARDIM_ZOOBOTANICO_137.setVisible(false);lyr_JARDIM_ZOOBOTANICO_138.setVisible(false);lyr_COMPLEXO_POLIESPORTIVO_139.setVisible(false);lyr_COMPLEXO_POLIESPORTIVO_140.setVisible(false);lyr_WHIT_HOUSE_BUILDING_141.setVisible(false);lyr_VIVENNA_142.setVisible(false);lyr_VITTA_SAO_VICENTE_143.setVisible(false);lyr_VITTA_PARQUE_SUL_144.setVisible(false);lyr_VITTA_ALVORADA_145.setVisible(false);lyr_VILLA_PUCCI_146.setVisible(false);lyr_VILLA_DORATTA_147.setVisible(false);lyr_VILLA_BELLA_148.setVisible(false);lyr_VILA_PIEMONTE_II_149.setVisible(false);lyr_VILA_OLIMPICA_150.setVisible(false);lyr_VILA_DI_ESPANHA_151.setVisible(false);lyr_VERSALHES_152.setVisible(false);lyr_TORONTO_RESIDENCE_153.setVisible(false);lyr_SONETTO_154.setVisible(false);lyr_SMART_CITY_EIXO_RESIDENCIAL_II_155.setVisible(false);lyr_SMART_CITY_EIXO_RESIDENCIAL_I_156.setVisible(false);lyr_SMART_CITY_EIXO_EMPRESARIAL_157.setVisible(false);lyr_SERVIDAO_GUANABARA_158.setVisible(false);lyr_SERVIDAO_GUANABARA_159.setVisible(false);lyr_SANTA_LINA_160.setVisible(false);lyr_SANT_ANITA_161.setVisible(false);lyr_RUA_ALFIO_BENEDINI_162.setVisible(false);lyr_RUA_ALFIO_BENEDINI_163.setVisible(false);lyr_RETIRO_VERA_CRUZ_1_164.setVisible(false);lyr_RESIDENCIAL_YASMIN_TORRES_165.setVisible(false);lyr_RESIDENCIAL_VALE_VERDE_166.setVisible(false);lyr_RESIDENCIAL_TELLINI_167.setVisible(false);lyr_RESIDENCIAL_SAO_CARLOS_II_168.setVisible(false);lyr_RESIDENCIAL_SAO_CARLOS_I_169.setVisible(false);lyr_RESIDENCIAL_SANTA_INES_170.setVisible(false);lyr_RESIDENCIAL_SANTA_FE_171.setVisible(false);lyr_RESIDENCIAL_QUINTA_DOS_OITIS_172.setVisible(false);lyr_RESIDENCIAL_QUINTA_DO_SOL_173.setVisible(false);lyr_RESIDENCIAL_POUSO_ALEGRE_II_174.setVisible(false);lyr_RESIDENCIAL_POUSO_ALEGRE_175.setVisible(false);lyr_RESIDENCIAL_PIAMALIM_176.setVisible(false);lyr_RESIDENCIAL_PARQUE_DOS_PASSAROS_177.setVisible(false);lyr_RESIDENCIAL_NAIR_RETUCI_II_178.setVisible(false);lyr_RESIDENCIAL_NAIR_RETUCI_179.setVisible(false);lyr_RESIDENCIAL_MORADA_DO_BOSQUE_180.setVisible(false);lyr_RESIDENCIAL_MARTHA_HELENA_181.setVisible(false);lyr_RESIDENCIAL_MARIO_TASSO_182.setVisible(false);lyr_RESIDENCIAL_MARIANA_ALARCON_183.setVisible(false);lyr_RESIDENCIAL_JARDIM_CANADA_184.setVisible(false);lyr_RESIDENCIAL_JABUTICABEIRAS_185.setVisible(false);lyr_RESIDENCIAL_IRINEU_ZANETTI_II_186.setVisible(false);lyr_RESIDENCIAL_IPES_GARDEN_187.setVisible(false);lyr_RESIDENCIAL_GRAMADOS_II_188.setVisible(false);lyr_RESIDENCIAL_GRAMADOS_189.setVisible(false);lyr_RESIDENCIAL_GAIA_190.setVisible(false);lyr_RESIDENCIAL_FRUTUOSO_191.setVisible(false);lyr_RESIDENCIAL_FAGGIONI_192.setVisible(false);lyr_RESIDENCIAL_ESSENZA_193.setVisible(false);lyr_RESIDENCIAL_ESSENCE_194.setVisible(false);lyr_RESIDENCIAL_DOMINGOS_JARDINI_195.setVisible(false);lyr_RESIDENCIAL_CINTRA_ALVES_196.setVisible(false);lyr_RESIDENCIAL_CIDADE_JARDIM_197.setVisible(false);lyr_RESIDENCIAL_BOA_VISTA_198.setVisible(false);lyr_RESIDENCIAL_ANA_HELENA_199.setVisible(false);lyr_RESIDENCIAL_ALTO_DA_FAZENDA_200.setVisible(false);lyr_RESERVA_SABINA_201.setVisible(false);lyr_RESERVA_ABAETE_202.setVisible(false);lyr_RECANTO_MENEGHETTI_203.setVisible(false);lyr_QUADRA_18_VILA_EXPOSICAO_204.setVisible(false);lyr_QUADRA_18_VILA_EXPOSICAO_205.setVisible(false);lyr_PROLONGAMENTO_SAMEL_PARK_206.setVisible(false);lyr_PARQUE_VILLA_LOBOS_207.setVisible(false);lyr_PARQUE_PALMEIRA_IMPERIAL_208.setVisible(false);lyr_PARQUE_MORADA_DA_MATA_209.setVisible(false);lyr_PARQUE_JACARANDA_210.setVisible(false);lyr_PARQUE_FLORA_211.setVisible(false);lyr_PARQUE_DOS_SABIAS_212.setVisible(false);lyr_PARQUE_DOS_COQUEIROS_213.setVisible(false);lyr_PARQUE_ALVORADA_214.setVisible(false);lyr_PARAGON_FASE_II_215.setVisible(false);lyr_PARAGON_216.setVisible(false);lyr_PALMEIRA_REAL_217.setVisible(false);lyr_MORADA_DO_VERDE_II_218.setVisible(false);lyr_MONTIE_219.setVisible(false);lyr_MONT_BLANC_RESIDENCE_220.setVisible(false);lyr_MILANO_221.setVisible(false);lyr_MASTERPLAN_BILD_VITTA_222.setVisible(false);lyr_JARDIM_STEPHANI_223.setVisible(false);lyr_JARDIM_SABINA_224.setVisible(false);lyr_JARDIM_PHEROLA_225.setVisible(false);lyr_JARDIM_NATAL_226.setVisible(false);lyr_JARDIM_MARIA_LUIZA_227.setVisible(false);lyr_JARDIM_MARIA_AUGUSTA_228.setVisible(false);lyr_JARDIM_HORIZONTE_229.setVisible(false);lyr_JARDIM_FLORA_230.setVisible(false);lyr_JARDIM_COLORADO_231.setVisible(false);lyr_JARDIM_ARIZONA_232.setVisible(false);lyr_JADE_233.setVisible(false);lyr_INFRATECNICA_234.setVisible(false);lyr_HORIZ_RESIDENCE_235.setVisible(false);lyr_HARMONIE_236.setVisible(false);lyr_GLEBA_NOSSA_SENHORA_AUXILIADORA_237.setVisible(false);lyr_FRANCA_B6_238.setVisible(false);lyr_FERRACINI_239.setVisible(false);lyr_FAZENDA_PROGRESSO_240.setVisible(false);lyr_FAZENDA_NOVA_ESPERANCA_241.setVisible(false);lyr_FAZENDA_E_GRANJA_SANTA_RITA_II_242.setVisible(false);lyr_FAZENDA_E_GRANJA_SANTA_RITA_I_243.setVisible(false);lyr_ELIAS_244.setVisible(false);lyr_EDIFICIO_SOL_NASCENTE_245.setVisible(false);lyr_EDIFICIO_RUA_DO_SOL_246.setVisible(false);lyr_EDIFICIO_RESIDENCIAL_SAO_JOSE_247.setVisible(false);lyr_EDIFICIO_RESIDENCIAL_HOPE_248.setVisible(false);lyr_EDIFICIO_CLIMENE_NOVELINO_249.setVisible(false);lyr_DIOCESE_DE_FRANCA_250.setVisible(false);lyr_DA_VINCI_251.setVisible(false);lyr_CONDOMINIO_RESIDENCIAL_TERRA_NOVA_252.setVisible(false);lyr_CONDOMINIO_II_CITY_PETROPOLIS_253.setVisible(false);lyr_CONDOMINIO_I_CITY_PETROPOLIS_254.setVisible(false);lyr_CHACARA_OLARIA_255.setVisible(false);lyr_CHACARA_BELA_VISTA_256.setVisible(false);lyr_BORDA_DA_MATA_257.setVisible(false);lyr_ALAMO_258.setVisible(false);lyr_ADONIS_1_259.setVisible(false);lyr_ABU_DHABI_260.setVisible(false);lyr_ETAPA_PREVIA_261.setVisible(false);lyr_ETAPA_DIRETRIZ_262.setVisible(false);lyr_ETAPA_DEFINITIVA_263.setVisible(false);lyr_ETAPA_APROVADO_264.setVisible(false);lyr_VESTIARIO_NO_CAMPO_SAO_JORGE_265.setVisible(false);lyr_UBS_SANTA_TEREZINHA_266.setVisible(false);lyr_UBS_SANTA_BARBARA_267.setVisible(false);lyr_UBS_PERES_ELIAS_268.setVisible(false);lyr_UBS_PARQUE_DO_HORTO_269.setVisible(false);lyr_UBS_PALMA_CONSTRUCAO_270.setVisible(false);lyr_REFORMA_POLIESPORTIVO_271.setVisible(false);lyr_REFORMA_MUSEU_272.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_PQ_CONTINENTAL_273.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_JD_PORTINARI_274.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_ESMERALDA_275.setVisible(false);lyr_REFORCO_ESTRUTURAL_COLEGIO_CHAMPAGNAT_276.setVisible(false);lyr_PRONTO_SOCORRO_ALVARO_AZZUZ_277.setVisible(false);lyr_POLICLINICA_278.setVisible(false);lyr_NOVO_NGA_279.setVisible(false);lyr_ESTABILIZACAO_DE_TALUDE_JD_BRASILANDIA_280.setVisible(false);lyr_ESCOLA_JOAO_LIPORONI_281.setVisible(false);lyr_EMEI_IZAURA_CUNHA_NUNES_282.setVisible(false);lyr_DRENAGEM_RUA_GENERAL_CARNEIRO_283.setVisible(false);lyr_DRENAGEM_CORREGO_DOS_BAGRES_284.setVisible(false);lyr_DRENAGEM_CORREGO_CUBATAO_285.setVisible(false);lyr_DRENAGEM_CANAL_JD_PALMEIRAS_286.setVisible(false);lyr_CRECHE_SAMEL_PARK_287.setVisible(false);lyr_CRAS_OESTE_REFORMA_288.setVisible(false);lyr_CRAS_NORTE_REFORMA_289.setVisible(false);lyr_CORPO_DE_BOMBEIROS_CIDADE_NOVA_290.setVisible(false);lyr_CONTENCAO_VIARIA_291.setVisible(false);lyr_CONSTRUCAO_CEPEL_SAO_JOSE_292.setVisible(false);lyr_CONSTRUCAO_CEPEL_JD_CAMBUI_293.setVisible(false);lyr_CAPSI_INFANTIL_CONSTRUCAO_294.setVisible(false);lyr_OBRAS_PUBLICAS_295.setVisible(false);lyr_FBDS_RIOS_DUPLOS_296.setVisible(false);lyr_FBDS_MASSAS_DAGUA_297.setVisible(false);lyr_FBDS_APP_298.setVisible(false);lyr_FBDS_NASCENTES_299.setVisible(false);lyr_FBDS_RIOS_SIMPLES_ZONA_URBANA12739KM_300.setVisible(false);lyr_FBDS_RIOS_SIMPLES_ZONA_RURAL74479KM_301.setVisible(false);lyr_CORPO_HIDRICO_CANAL_FECHADO088KM_302.setVisible(false);lyr_CORPO_HIDRICO_CANAL_ABERTO1252KM_303.setVisible(false);lyr_PARQUE_ZUMBI_DOS_PALMARES_304.setVisible(false);lyr_ATERRO_DAS_MARITACAS_305.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_3_306.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_2_307.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_1_308.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_309.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_GEO_ANALITICA_310.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_AVATZ_GAS_311.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_AVATZ_AGUA_312.setVisible(false);lyr_AREA_B_DA_FAZENDA_MUNICIPAL_313.setVisible(false);lyr_AREA_B_DA_FAZENDA_MUNICIPAL_314.setVisible(false);lyr_PARTE_DA_AREA_G_AVERBADA_315.setVisible(false);lyr_PARTE_DA_AREA_G_A_SER_AVERBADA_316.setVisible(false);lyr_CONJUNTO_HABITACIONAL_317.setVisible(false);lyr_AV_ACESSO_COLEGIO_AGRICOLA_318.setVisible(false);lyr_AREA_N2_319.setVisible(false);lyr_AREA_N1_320.setVisible(false);lyr_AREA_N_321.setVisible(false);lyr_AREA_K_322.setVisible(false);lyr_AREA_J_323.setVisible(false);lyr_AREA_I_324.setVisible(false);lyr_AREA_H_325.setVisible(false);lyr_AREA_G_326.setVisible(false);lyr_AREA_F_327.setVisible(false);lyr_AREA_E_328.setVisible(false);lyr_AREA_D_329.setVisible(false);lyr_AREA_C_330.setVisible(false);lyr_AREA_B_331.setVisible(false);lyr_AREA_A_332.setVisible(false);lyr_PROPOSTO_333.setVisible(false);lyr_EM_FUNCIONAMENTO_334.setVisible(false);lyr_EM_CONSTRUCAO_335.setVisible(false);lyr_DrenagensExistentes_336.setVisible(false);lyr_DRENAGEM_VILLAGIO_DI_FIRENZE_337.setVisible(false);lyr_DRENAGEM_VILLA_SANTA_GIANNA_338.setVisible(false);lyr_DRENAGEM_VILLA_PUCCI_339.setVisible(false);lyr_DRENAGEM_VILLA_DA_MATA_340.setVisible(false);lyr_DRENAGEM_VILA_TOTOLI_341.setVisible(false);lyr_DRENAGEM_VILA_REAL_342.setVisible(false);lyr_DRENAGEM_VILA_DORATTA_343.setVisible(false);lyr_DRENAGEM_SAO_PEDRO_II_344.setVisible(false);lyr_DRENAGEM_SANTA_FE_345.setVisible(false);lyr_DRENAGEM_VEREDAS_DE_FRANCA_346.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ZANETTI_347.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_TELLINI_348.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SINSAUDE_349.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_TOMAZ_350.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_JOAO_BATISTA_351.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_JERONIMO_352.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SANTA_INES_353.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_QUINTA_DOS_OITIS_354.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_POUSO_ALEGRE_355.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_PARQUE_FLORA_356.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_PALERMO_357.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_MEIRELLES_358.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ITAPUA_359.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_GAIA_360.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_FERRACINI_361.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_FAGGIONI_362.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ECOSTILO_363.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_DOURADO_364.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_BALDASSARI_365.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ANA_HELENA_366.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_AMAZONAS_367.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ALTO_VILA_APARECIDA_368.setVisible(false);lyr_DRENAGEM_RESID_COLINA_DO_ESPRAIADO_369.setVisible(false);lyr_DRENAGEM_RECREIO_CAMPO_BELO_370.setVisible(false);lyr_DRENAGEM_RECANTO_MENEGHETTI_371.setVisible(false);lyr_DRENAGEM_PROL_VILA_SANTA_TEREZINHA_372.setVisible(false);lyr_DRENAGEM_PROL_VILA_ISABEL_373.setVisible(false);lyr_DRENAGEM_PROL_JARDIM_MARTINS_374.setVisible(false);lyr_DRENAGEM_PROL_JARDIM_DO_EDEN_375.setVisible(false);lyr_DRENAGEM_POLO_IND_ABILIO_NOGUEIRA_376.setVisible(false);lyr_DRENAGEM_PARQUE_UNIVERSITARIO_377.setVisible(false);lyr_DRENAGEM_PARQUE_SANTA_ADELIA_378.setVisible(false);lyr_DRENAGEM_PARQUE_MOEMA_379.setVisible(false);lyr_DRENAGEM_PARQUE_JOAO_LEITE_380.setVisible(false);lyr_DRENAGEM_PARQUE_FRANVILLE_381.setVisible(false);lyr_DRENAGEM_PARQUE_DOS_SABIAS_382.setVisible(false);lyr_DRENAGEM_PARQUE_DOS_COQUEIROS_383.setVisible(false);lyr_DRENAGEM_PARQUE_DAS_ARVORES_384.setVisible(false);lyr_DRENAGEM_PARQUE_CASTELO_385.setVisible(false);lyr_DRENAGEM_PARQUE_BOA_VISTA_386.setVisible(false);lyr_DRENAGEM_PARQ_RESD_SANTA_MARIA_387.setVisible(false);lyr_DRENAGEM_PARAGON_388.setVisible(false);lyr_DRENAGEM_NAIR_RETUSSI_I_389.setVisible(false);lyr_DRENAGEM_JOAO_LIPORONI_390.setVisible(false);lyr_DRENAGEM_JARDIM_SIMOES_391.setVisible(false);lyr_DRENAGEM_JARDIM_SAO_LUIZ_392.setVisible(false);lyr_DRENAGEM_JARDIM_SAO_GABRIEL_393.setVisible(false);lyr_DRENAGEM_JARDIM_SANTA_LUCIA_394.setVisible(false);lyr_DRENAGEM_JARDIM_SANTA_BARBARA_395.setVisible(false);lyr_DRENAGEM_JARDIM_PULICANO_396.setVisible(false);lyr_DRENAGEM_JARDIM_PORTINARI_397.setVisible(false);lyr_DRENAGEM_JARDIM_PIRATININGA_398.setVisible(false);lyr_DRENAGEM_JARDIM_PAULO_ARCHETTI_399.setVisible(false);lyr_DRENAGEM_JARDIM_PAULISTANO_400.setVisible(false);lyr_DRENAGEM_JARDIM_PALMA_401.setVisible(false);lyr_DRENAGEM_JARDIM_NOSSA_SENHORA_DAS_GRACAS_402.setVisible(false);lyr_DRENAGEM_JARDIM_NOEMIA_403.setVisible(false);lyr_DRENAGEM_JARDIM_NATAL_404.setVisible(false);lyr_DRENAGEM_JARDIM_MARTINS_405.setVisible(false);lyr_DRENAGEM_JARDIM_MARIA_LUIZA_406.setVisible(false);lyr_DRENAGEM_JARDIM_LIBANO_407.setVisible(false);lyr_DRENAGEM_JARDIM_IPANEMA_408.setVisible(false);lyr_DRENAGEM_JARDIM_BUENO_409.setVisible(false);lyr_DRENAGEM_JARDIM_BOTANICO_410.setVisible(false);lyr_DRENAGEM_JARDIM_BARAO_411.setVisible(false);lyr_DRENAGEM_JARDIM_AVIACAO_412.setVisible(false);lyr_DRENAGEM_JARDIM_ARIZONA_II_413.setVisible(false);lyr_DRENAGEM_JARDIM_ARIZONA_I_414.setVisible(false);lyr_DRENAGEM_JARDIM_AEROPORTO_II_415.setVisible(false);lyr_DRENAGEM_INDUSTRIAL_BOM_JARDIM_416.setVisible(false);lyr_DRENAGEM_GRAMADOS_I_417.setVisible(false);lyr_DRENAGEM_FRANCA_POLO_CLUBE_418.setVisible(false);lyr_DRENAGEM_DOMINGOS_JARDINI_419.setVisible(false);lyr_DRENAGEM_DINFRA_II_420.setVisible(false);lyr_DRENAGEM_CITY_PETROPOLIS_421.setVisible(false);lyr_DRENAGEM_ATLANTA_PARK_422.setVisible(false);lyr_DRENAGEM_ANA_DOROTHEA_423.setVisible(false);lyr_DRENAGEM_ALTO_DA_FAZENDA_424.setVisible(false);lyr_REGIAO_SUL_425.setVisible(false);lyr_REGIAO_OESTE_426.setVisible(false);lyr_REGIAO_NORTE_427.setVisible(false);lyr_REGIAO_LESTE_428.setVisible(false);lyr_BAIRROS_429.setVisible(false);lyr_VOCOROCAS27UNID_430.setVisible(false);lyr_LOCAIS_DE_DIFICIL_ACESSO12UNID_431.setVisible(false);lyr_CONTEINERES286UNID_432.setVisible(false);lyr_ARVORES_IMUNE_AO_CORTE9UNID_433.setVisible(false);lyr_ACADEMIAS_AO_AR_LIVRE84UNID_434.setVisible(false);lyr_SERVICO_DE_SAUDE21UNID_435.setVisible(false);lyr_RECICLAVEIS15UNID_436.setVisible(false);lyr_PNEUS1UNID_437.setVisible(false);lyr_PILHAS_E_BATERIAS17UNID_438.setVisible(false);lyr_PERIGOSOS1UNID_439.setVisible(false);lyr_OLEO_LUBRIFICANTE1UNID_440.setVisible(false);lyr_OLEO_DE_COZINHA5UNID_441.setVisible(false);lyr_MASSA_VERDE1UNID_442.setVisible(false);lyr_MADEIRAS1UNID_443.setVisible(false);lyr_LATAS_DE_TINTA2UNID_444.setVisible(false);lyr_LAMPADAS4UNID_445.setVisible(false);lyr_INSERVIVEIS4UNID_446.setVisible(false);lyr_GESSO1UNID_447.setVisible(false);lyr_EMBALAGENS_AGROTOXICO1UNID_448.setVisible(false);lyr_ELETRONICOS3UNID_449.setVisible(false);lyr_COURO1UNID_450.setVisible(false);lyr_CONSTRUCAO_CIVIL7UNID_451.setVisible(false);lyr_CHAPAS_DE_RAIO_X1UNID_452.setVisible(false);lyr_ZONA_URBANA_4_453.setVisible(false);lyr_ZONA_URBANA_3_454.setVisible(false);lyr_ZONA_URBANA_2_455.setVisible(false);lyr_ZONA_URBANA_1_456.setVisible(false);lyr_ZONA_RURAL_SUL_9_457.setVisible(false);lyr_ZONA_RURAL_SUL_8_458.setVisible(false);lyr_ZONA_RURAL_SUL_7_459.setVisible(false);lyr_ZONA_RURAL_SUL_6_460.setVisible(false);lyr_ZONA_RURAL_SUL_5_461.setVisible(false);lyr_ZONA_RURAL_SUL_4_462.setVisible(false);lyr_ZONA_RURAL_SUL_3_463.setVisible(false);lyr_ZONA_RURAL_SUL_2_464.setVisible(false);lyr_ZONA_RURAL_SUL_10_465.setVisible(false);lyr_ZONA_RURAL_SUL_1_466.setVisible(false);lyr_ZONA_RURAL_NORTE_8_467.setVisible(false);lyr_ZONA_RURAL_NORTE_7_468.setVisible(false);lyr_ZONA_RURAL_NORTE_6_469.setVisible(false);lyr_ZONA_RURAL_NORTE_5_470.setVisible(false);lyr_ZONA_RURAL_NORTE_4_471.setVisible(false);lyr_ZONA_RURAL_NORTE_3_472.setVisible(false);lyr_ZONA_RURAL_NORTE_2_473.setVisible(false);lyr_ZONA_RURAL_NORTE_1_474.setVisible(false);lyr_PROTECAO_AERODROMO_475.setVisible(false);lyr_HELIPONTO_HOSPITAL_REGIONAL_476.setVisible(false);lyr_HELIPONTO_EDIFICIO_PRIME_477.setVisible(false);lyr_CLASSE_VB_478.setVisible(false);lyr_CLASSE_VA_479.setVisible(false);lyr_CLASSE_IVC_480.setVisible(false);lyr_CLASSE_IVB_481.setVisible(false);lyr_CLASSE_IVA_482.setVisible(false);lyr_CLASSE_IIIC_483.setVisible(false);lyr_CLASSE_IIIB_484.setVisible(false);lyr_CLASSE_IIIA_485.setVisible(false);lyr_CLASSE_II_486.setVisible(false);lyr_CLASSE_I_487.setVisible(false);lyr_CAR_RESERVA_LEGAL_FRANCA_488.setVisible(false);lyr_CAR_AREA_IMOVEL_489.setVisible(false);lyr_S_S_2_490.setVisible(false);lyr_S_S_1_491.setVisible(false);lyr_S_C_492.setVisible(false);lyr_R_R_493.setVisible(false);lyr_R_ID_494.setVisible(false);lyr_R_I_495.setVisible(false);lyr_R_ED_496.setVisible(false);lyr_R_E_497.setVisible(false);lyr_R_CD_498.setVisible(false);lyr_R_C_499.setVisible(false);lyr_ZONAPRESSAO_500.setVisible(false);lyr_ABASTECIMENTO_501.setVisible(false);lyr_A_REDE_EXIST_2_502.setVisible(false);lyr_A_REDE_EXIST_1_503.setVisible(false);lyr_A_REDE_ABAND_504.setVisible(false);lyr_A_ELEMENTO_2_9_505.setVisible(false);lyr_A_ELEMENTO_2_8_506.setVisible(false);lyr_A_ELEMENTO_2_7_507.setVisible(false);lyr_A_ELEMENTO_2_6_508.setVisible(false);lyr_A_ELEMENTO_2_5_509.setVisible(false);lyr_A_ELEMENTO_2_4_510.setVisible(false);lyr_A_ELEMENTO_2_3_511.setVisible(false);lyr_A_ELEMENTO_2_2_512.setVisible(false);lyr_A_ELEMENTO_2_1_513.setVisible(false);lyr_A_ELEMENTO_1_4_514.setVisible(false);lyr_A_ELEMENTO_1_3_515.setVisible(false);lyr_A_ELEMENTO_1_2_516.setVisible(false);lyr_A_ELEMENTO_1_1_517.setVisible(false);lyr_A_ADU_PROJ_518.setVisible(false);lyr_A_ADU_EXIST_519.setVisible(false);lyr_A_ADU_ABAND_520.setVisible(false);lyr_IP_ILUMINACAO_PUBLICA_521.setVisible(false);lyr_SOBRA_DE_AREA2UNID79919M_522.setVisible(false);lyr_LOTEAMENTO_FECHADO150UNID70793681M_523.setVisible(false);lyr_LOTE_EMDEF10UNID218783M_524.setVisible(false);lyr_LOTE_EMDEF_525.setVisible(false);lyr_LOTE_COM_EDIFICACAO20UNID508062M_526.setVisible(false);lyr_LOTE_COM_EDIFICACAO_527.setVisible(false);lyr_LOTE252UNID7530210M_528.setVisible(false);lyr_LOTE_529.setVisible(false);lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530.setVisible(false);lyr_LEILAO_PROCESSO_7954202537_531.setVisible(false);lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532.setVisible(false);lyr_LEILAO_PROCESSO_26525202569_533.setVisible(false);lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534.setVisible(false);lyr_LEILAO_PROCESSO_21986202545_535.setVisible(false);lyr_LEILAO_HOMOLOGADO4UNID334770M_536.setVisible(false);lyr_LEILAO_HOMOLOGADO_537.setVisible(false);lyr_AREA_VERDE2019UNID845340924M_538.setVisible(false);lyr_AREA_PATRIMONIAL69UNID121924073M_539.setVisible(false);lyr_AREA_INSTITUCIONAL358UNID205918278M_540.setVisible(false);lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541.setVisible(false);lyr_APP149UNID223091507M_542.setVisible(false);lyr_TRPRL_CETESB_543.setVisible(false);lyr_TRPRL_CETESB_544.setVisible(false);lyr_TCRA_MUNICIPAL_545.setVisible(false);lyr_TCRA_MUNICIPAL_546.setVisible(false);lyr_TCRA_CETESB_PARCELAMENTO_547.setVisible(false);lyr_TCRA_CETESB_PARCELAMENTO_548.setVisible(false);lyr_TCRA_CETESB_549.setVisible(false);lyr_TCRA_CETESB_550.setVisible(false);lyr_TAC_MP_551.setVisible(false);lyr_TAC_MP_552.setVisible(false);lyr_PLANTIO_VOLUNTARIO_553.setVisible(false);lyr_PLANTIO_VOLUNTARIO_554.setVisible(false);lyr_ANUENCIA_555.setVisible(false);lyr_ANUENCIA_556.setVisible(false);lyr_AIIPA_CETESB_557.setVisible(false);lyr_AIIPA_CETESB_558.setVisible(false);lyr_ACAO_CIVIL_PUBLICA_559.setVisible(false);lyr_ACAO_CIVIL_PUBLICA_560.setVisible(false);
-var layersList = [group_ZONA_CARTOGRAFICA,group_ZONEAMENTO_AMBIENTAL_BACIA_DO_RIO_CANOAS,group_ZONEAMENTO,group_SISTEMA_VIARIO,group_SECRETARIA_SAUDE,group_SECRETARIA_ESPORTE_CULTURA,group_SECRETARIA_EDUCACAO,group_RODOVIAS_E_ESTRADAS,group_REURB,group_PROJETOS_PUBLICOS,group_PROGRAMA_ADOTE_UMA_PRACA,group_PONTOS_VICIADOS,group_PARQUES_DE_FRANCA,group_PARCELAMENTO_DO_SOLO,group_OBRAS_PUBLICAS,group_HIDROGRAFIA_FBDS,group_GERENCIAMENTO_DE_AREAS_CONTAMINADAS,group_FAZENDA_MUNICIPAL_POUSO_ALTO,group_ECOPONTOS,group_DRENAGEM,group_DIVISAO_TERRITORIAL_MUNICIPAL,group_DIVERSOS,group_DESCARTE_CORRETO_DE_RESIDUOS,group_DECLIVIDADE,group_CONTROLE_AEREO,group_CLASSES_DE_RISCO_IPT,group_CAR,group_CADASTRO_DA_REDE_DE_ESGOTO,group_CADASTRO_DA_REDE_DE_AGUA,group_CADASTRO_DA_ILUMINACAO_PUBLICA,group_AREAS_PUBLICAS,group_AREAS_DE_COMPENSACAO_AMBIENTAL];
+lyr_GoogleMaps_0.setVisible(false);lyr_GoogleSatelliteHybrid_1.setVisible(false);lyr_GoogleSatellite_2.setVisible(true);lyr_LIMITE_MUNICIPAL_3.setVisible(true);lyr_BACIA_RIO_CANOAS_LC_432_2024_4.setVisible(false);lyr_BACIA_RIO_CANOAS_LC_100_2006_5.setVisible(false);lyr_BACIA_RIBEIRAO_DA_ONCA_6.setVisible(false);lyr_ARO_REMANESCENTES_FLORESTAIS_7.setVisible(false);lyr_ARO_FAIXA_DE_CUESTAS_8.setVisible(false);lyr_ARO_AREA_DE_AMORTECIMENTO_9.setVisible(false);lyr_ARO_APP_10.setVisible(false);lyr_ARA_INCONGRUENCIAS_EM_APP_11.setVisible(false);lyr_ARA_ETE_LAGOAS_12.setVisible(false);lyr_ARA_ATERROS_13.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_3_14.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_2_15.setVisible(false);lyr_AOD_BAIXA_DENSIDADE_NIVEL_1_16.setVisible(false);lyr_AOD_AUS_FASE_2_17.setVisible(false);lyr_AOD_AUS_FASE_1_18.setVisible(false);lyr_AOD_AREA_URBANA_CONSOLIDADA_19.setVisible(false);lyr_SUB_MACROZONA_DE_OCUPACAO_RESTRITA_20.setVisible(false);lyr_SUB_MACROZONA_DE_OCUPACAO_PREFERENCIAL_21.setVisible(false);lyr_SUB_MACROZONA_DE_EXPANSAO_URBANA_22.setVisible(false);lyr_MACROZONA_DO_RIO_CANOAS_23.setVisible(false);lyr_EXPANSAO_URBANA_LC_324_2019_24.setVisible(false);lyr_EXPANSAO_URBANA_LC_235_2013_25.setVisible(false);lyr_EXPANSAO_URBANA_LC_140_2009_26.setVisible(false);lyr_EXPANSAO_URBANA_LC_050_2003_27.setVisible(false);lyr_AREAS_DAS_BACIAS_DOS_RIOS_CANOAS_E_POUSO_ALEGRE_28.setVisible(false);lyr_AREA_ESPECIAL_RESIDENCIAIS_UNIFAMILIARES_29.setVisible(false);lyr_AREA_ESPECIAL_LAZER_INTERESSE_TURISTICO_E_CULTURA_30.setVisible(false);lyr_AREA_ESPECIAL_INDUSTRIAL_E_LOGISTICA_31.setVisible(false);lyr_AREA_ESPECIAL_DE_INTERESSE_SOCIAL_32.setVisible(false);lyr_ARTERIS_33.setVisible(false);lyr_ZONA_SUL_VIA_EXPRESSA_EXISTENTE_34.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_VIA_PARQUE_35.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_COLETORA_36.setVisible(false);lyr_ZONA_SUL_DIRETRIZ_AVENIDA_37.setVisible(false);lyr_ZONA_SUL_AVENIDA_EXISTENTE_38.setVisible(false);lyr_SISTEMA_VIARIO_PRINCIPAL_39.setVisible(false);lyr_RODOVIAS_VIAS_ARTERIAIS_40.setVisible(false);lyr_RODOVIAS_41.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SPA_397_334_42.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SP_345_2_43.setVisible(false);lyr_FAIXA_DE_DOMINIO_DER_SP_334_2_44.setVisible(false);lyr_EXPANSAO_DO_SISTEMA_VIARIO_45.setVisible(false);lyr_VIGILANCIA_EM_SAUDE5UNID_46.setVisible(false);lyr_UNIDADE_DE_URGENCIA_E_EMERGENCIA8UNID_47.setVisible(false);lyr_SERVICO_DE_ESPECIALIDADES_DIAGNOSTICO14UNID_48.setVisible(false);lyr_GESTAO_ADMINISTRATIVO3UNID_49.setVisible(false);lyr_ATENCAO_PRIMARIA24UNID_50.setVisible(false);lyr_TEATRO2UNID_51.setVisible(false);lyr_SECRETARIA1UNID_52.setVisible(false);lyr_QUADRA3UNID_53.setVisible(false);lyr_PRACA2UNID_54.setVisible(false);lyr_PISTA1UNID_55.setVisible(false);lyr_PISCINA1UNID_56.setVisible(false);lyr_PINACOTECA1UNID_57.setVisible(false);lyr_PAVILHAO1UNID_58.setVisible(false);lyr_PARQUE2UNID_59.setVisible(false);lyr_MUSEU2UNID_60.setVisible(false);lyr_GINASIO5UNID_61.setVisible(false);lyr_ESTADIO1UNID_62.setVisible(false);lyr_CONJUNTO4UNID_63.setVisible(false);lyr_CEPEL12UNID_64.setVisible(false);lyr_CENTRO4UNID_65.setVisible(false);lyr_CASA1UNID_66.setVisible(false);lyr_CAMPO26UNID_67.setVisible(false);lyr_BIBLIOTECA1UNID_68.setVisible(false);lyr_ARENA3UNID_69.setVisible(false);lyr_UNIVERSIDADE_ABERTA_DO_BRASIL1UNID_70.setVisible(false);lyr_SETOR_DE_MERENDA1UNID_71.setVisible(false);lyr_SECRETARIA_DE_EDUCACAO1UNID_72.setVisible(false);lyr_ESPACO_DE_DIFUSAO_CIENTIFICA1UNID_73.setVisible(false);lyr_ENSINO_FUNDAMENTAL3UNID_74.setVisible(false);lyr_EJA3UNID_75.setVisible(false);lyr_ED_INFANTIL_ENS_FUNDAMENTAL39UNID_76.setVisible(false);lyr_EDUCACAO_INFANTIL9UNID_77.setVisible(false);lyr_CRECHE_PRE_ESCOLA45UNID_78.setVisible(false);lyr_CRECHE35UNID_79.setVisible(false);lyr_CENTRO_DE_EDUCACAO_INTEGRADA1UNID_80.setVisible(false);lyr_ALMOCHARIFADO_EDUCACAO1UNID_81.setVisible(false);lyr_ALFABETIZACAO_DE_JOVENS_E_ADULTOS15UNID_82.setVisible(false);lyr_FAIXA_DE_MANUTENCAO_PERIODICA_83.setVisible(false);lyr_RODOVIAS_MUNICIPAIS_84.setVisible(false);lyr_RODOVIAS_ESTADUAIS_85.setVisible(false);lyr_ESTRADAS_RURAIS_MUNICIPAIS_86.setVisible(false);lyr_REGULARIZADO_87.setVisible(false);lyr_REGULARIZADO9UNID_88.setVisible(false);lyr_IRREGULAR_89.setVisible(false);lyr_IRREGULAR200UNID_90.setVisible(false);lyr_UBS_PROLONGAMENTO_ANGELA_ROSA_91.setVisible(false);lyr_REFORMA_COLEGIO_CHAMPAGNAT_92.setVisible(false);lyr_REFORMA_BARRACAO_GINASTICA_RITIMICA_EARTITI_93.setVisible(false);lyr_REFORMA_ANTIGO_NGA_94.setVisible(false);lyr_PISTA_DE_KART_95.setVisible(false);lyr_PAVIM_COLEGIO_AGRICOLA_96.setVisible(false);lyr_PARQUE_RAIZES_DO_AMOR_97.setVisible(false);lyr_PARQUE_LUPERCIO_TAVEIRA_98.setVisible(false);lyr_FUSSOL_99.setVisible(false);lyr_FRANCAL_100.setVisible(false);lyr_ESCOLA_LEPORACE_ANTIGO_5_DP_101.setVisible(false);lyr_EMEI_PROF_MARIA_DE_LOURDES_PELIZARIO_102.setVisible(false);lyr_EMEI_IZAURA_CUNHA_NUNES_103.setVisible(false);lyr_EMEB_PROF_WILSON_SCARABUCCI_104.setVisible(false);lyr_EMEB_PROF_ALDO_PRATA_105.setVisible(false);lyr_EMEB_FREI_GERMANO_106.setVisible(false);lyr_DRENAGEM_RUA_MARIO_MARTINS_107.setVisible(false);lyr_DRENAGEM_DOM_PEDRO_108.setVisible(false);lyr_DRENAGEM_AV_WILLIAN_AZZUZ_109.setVisible(false);lyr_CRECHE_JARDIM_IPANEMA_110.setVisible(false);lyr_CRECHE_FONTE_DE_LUZ_II_111.setVisible(false);lyr_CEPEL_CITY_PETROPOLIS_112.setVisible(false);lyr_CANIL_GATIL_113.setVisible(false);lyr_CALCADA_DR_WILLIAN_114.setVisible(false);lyr_ARENA_LAZER_JD_PORTINARI_115.setVisible(false);lyr_ARENA_DE_LAZER_VERA_CRUZ_116.setVisible(false);lyr_ARENA_DE_LAZER_JARDIM_AEPORTO_I_117.setVisible(false);lyr_PROJETOS_PUBLICOS_118.setVisible(false);lyr_PROG_ADOTE_UMA_PRACA357UNID34372191M_119.setVisible(false);lyr_RESPONSAVEL_EGNALDO197UNID19044768M_120.setVisible(false);lyr_RESPONSAVEL_DILU160UNID16466132M_121.setVisible(false);lyr_IMOVEL_PUBLICO130UNID_122.setVisible(false);lyr_IMOVEL_PRIVADO_URBANO102UNID_123.setVisible(false);lyr_IMOVEL_PRIVADO_URBANO102UNID_124.setVisible(false);lyr_IMOVEL_PRIVADO_RURAL1UNID_125.setVisible(false);lyr_IMOVEL_PRIVADO_RURAL1UNID_126.setVisible(false);lyr_PARQUE_DOS_TRABALHADORES_127.setVisible(false);lyr_PARQUE_DOS_TRABALHADORES_128.setVisible(false);lyr_PARQUE_DE_EXPOSICOES_FERNANDO_COSTA_129.setVisible(false);lyr_PARQUE_DE_EXPOSICOES_FERNANDO_COSTA_130.setVisible(false);lyr_PARQUE_CAXAMBU_131.setVisible(false);lyr_PARQUE_CAXAMBU_132.setVisible(false);lyr_PARQUE_AMBIENTAL_SEBASTIAO_ALVES_BRANQUINHO_133.setVisible(false);lyr_PARQUE_AMBIENTAL_SEBASTIAO_ALVES_BRANQUINHO_134.setVisible(false);lyr_PARQUE_AMBIENTAL_LUPERCIO_TAVEIRA_135.setVisible(false);lyr_PARQUE_AMBIENTAL_LUPERCIO_TAVEIRA_136.setVisible(false);lyr_JARDIM_ZOOBOTANICO_137.setVisible(false);lyr_JARDIM_ZOOBOTANICO_138.setVisible(false);lyr_COMPLEXO_POLIESPORTIVO_139.setVisible(false);lyr_COMPLEXO_POLIESPORTIVO_140.setVisible(false);lyr_WHIT_HOUSE_BUILDING_141.setVisible(false);lyr_VIVENNA_142.setVisible(false);lyr_VITTA_SAO_VICENTE_143.setVisible(false);lyr_VITTA_PARQUE_SUL_144.setVisible(false);lyr_VITTA_ALVORADA_145.setVisible(false);lyr_VILLA_PUCCI_146.setVisible(false);lyr_VILLA_DORATTA_147.setVisible(false);lyr_VILLA_BELLA_148.setVisible(false);lyr_VILA_PIEMONTE_II_149.setVisible(false);lyr_VILA_OLIMPICA_150.setVisible(false);lyr_VILA_DI_ESPANHA_151.setVisible(false);lyr_VERSALHES_152.setVisible(false);lyr_TORONTO_RESIDENCE_153.setVisible(false);lyr_SONETTO_154.setVisible(false);lyr_SMART_CITY_EIXO_RESIDENCIAL_II_155.setVisible(false);lyr_SMART_CITY_EIXO_RESIDENCIAL_I_156.setVisible(false);lyr_SMART_CITY_EIXO_EMPRESARIAL_157.setVisible(false);lyr_SERVIDAO_GUANABARA_158.setVisible(false);lyr_SERVIDAO_GUANABARA_159.setVisible(false);lyr_SANTA_LINA_160.setVisible(false);lyr_SANT_ANITA_161.setVisible(false);lyr_RUA_ALFIO_BENEDINI_162.setVisible(false);lyr_RUA_ALFIO_BENEDINI_163.setVisible(false);lyr_RETIRO_VERA_CRUZ_1_164.setVisible(false);lyr_RESIDENCIAL_YASMIN_TORRES_165.setVisible(false);lyr_RESIDENCIAL_VALE_VERDE_166.setVisible(false);lyr_RESIDENCIAL_TELLINI_167.setVisible(false);lyr_RESIDENCIAL_SAO_CARLOS_II_168.setVisible(false);lyr_RESIDENCIAL_SAO_CARLOS_I_169.setVisible(false);lyr_RESIDENCIAL_SANTA_INES_170.setVisible(false);lyr_RESIDENCIAL_SANTA_FE_171.setVisible(false);lyr_RESIDENCIAL_QUINTA_DOS_OITIS_172.setVisible(false);lyr_RESIDENCIAL_QUINTA_DO_SOL_173.setVisible(false);lyr_RESIDENCIAL_POUSO_ALEGRE_II_174.setVisible(false);lyr_RESIDENCIAL_POUSO_ALEGRE_175.setVisible(false);lyr_RESIDENCIAL_PIAMALIM_176.setVisible(false);lyr_RESIDENCIAL_PARQUE_DOS_PASSAROS_177.setVisible(false);lyr_RESIDENCIAL_NAIR_RETUCI_II_178.setVisible(false);lyr_RESIDENCIAL_NAIR_RETUCI_179.setVisible(false);lyr_RESIDENCIAL_MORADA_DO_BOSQUE_180.setVisible(false);lyr_RESIDENCIAL_MARTHA_HELENA_181.setVisible(false);lyr_RESIDENCIAL_MARIO_TASSO_182.setVisible(false);lyr_RESIDENCIAL_MARIANA_ALARCON_183.setVisible(false);lyr_RESIDENCIAL_JARDIM_CANADA_184.setVisible(false);lyr_RESIDENCIAL_JABUTICABEIRAS_185.setVisible(false);lyr_RESIDENCIAL_IRINEU_ZANETTI_II_186.setVisible(false);lyr_RESIDENCIAL_IPES_GARDEN_187.setVisible(false);lyr_RESIDENCIAL_GRAMADOS_II_188.setVisible(false);lyr_RESIDENCIAL_GRAMADOS_189.setVisible(false);lyr_RESIDENCIAL_GAIA_190.setVisible(false);lyr_RESIDENCIAL_FRUTUOSO_191.setVisible(false);lyr_RESIDENCIAL_FAGGIONI_192.setVisible(false);lyr_RESIDENCIAL_ESSENZA_193.setVisible(false);lyr_RESIDENCIAL_ESSENCE_194.setVisible(false);lyr_RESIDENCIAL_DOMINGOS_JARDINI_195.setVisible(false);lyr_RESIDENCIAL_CINTRA_ALVES_196.setVisible(false);lyr_RESIDENCIAL_CIDADE_JARDIM_197.setVisible(false);lyr_RESIDENCIAL_BOA_VISTA_198.setVisible(false);lyr_RESIDENCIAL_ANA_HELENA_199.setVisible(false);lyr_RESIDENCIAL_ALTO_DA_FAZENDA_200.setVisible(false);lyr_RESERVA_SABINA_201.setVisible(false);lyr_RESERVA_ABAETE_202.setVisible(false);lyr_RECANTO_MENEGHETTI_203.setVisible(false);lyr_QUADRA_18_VILA_EXPOSICAO_204.setVisible(false);lyr_QUADRA_18_VILA_EXPOSICAO_205.setVisible(false);lyr_PROLONGAMENTO_SAMEL_PARK_206.setVisible(false);lyr_PARQUE_VILLA_LOBOS_207.setVisible(false);lyr_PARQUE_PALMEIRA_IMPERIAL_208.setVisible(false);lyr_PARQUE_MORADA_DA_MATA_209.setVisible(false);lyr_PARQUE_JACARANDA_210.setVisible(false);lyr_PARQUE_FLORA_211.setVisible(false);lyr_PARQUE_DOS_SABIAS_212.setVisible(false);lyr_PARQUE_DOS_COQUEIROS_213.setVisible(false);lyr_PARQUE_ALVORADA_214.setVisible(false);lyr_PARAGON_FASE_II_215.setVisible(false);lyr_PARAGON_216.setVisible(false);lyr_PALMEIRA_REAL_217.setVisible(false);lyr_MORADA_DO_VERDE_II_218.setVisible(false);lyr_MONTIE_219.setVisible(false);lyr_MONT_BLANC_RESIDENCE_220.setVisible(false);lyr_MILANO_221.setVisible(false);lyr_MASTERPLAN_BILD_VITTA_222.setVisible(false);lyr_JARDIM_STEPHANI_223.setVisible(false);lyr_JARDIM_SABINA_224.setVisible(false);lyr_JARDIM_PHEROLA_225.setVisible(false);lyr_JARDIM_NATAL_226.setVisible(false);lyr_JARDIM_MARIA_LUIZA_227.setVisible(false);lyr_JARDIM_MARIA_AUGUSTA_228.setVisible(false);lyr_JARDIM_HORIZONTE_229.setVisible(false);lyr_JARDIM_FLORA_230.setVisible(false);lyr_JARDIM_COLORADO_231.setVisible(false);lyr_JARDIM_ARIZONA_232.setVisible(false);lyr_JADE_233.setVisible(false);lyr_INFRATECNICA_234.setVisible(false);lyr_HORIZ_RESIDENCE_235.setVisible(false);lyr_HARMONIE_236.setVisible(false);lyr_GLEBA_NOSSA_SENHORA_AUXILIADORA_237.setVisible(false);lyr_FRANCA_B6_238.setVisible(false);lyr_FERRACINI_239.setVisible(false);lyr_FAZENDA_PROGRESSO_240.setVisible(false);lyr_FAZENDA_NOVA_ESPERANCA_241.setVisible(false);lyr_FAZENDA_E_GRANJA_SANTA_RITA_II_242.setVisible(false);lyr_FAZENDA_E_GRANJA_SANTA_RITA_I_243.setVisible(false);lyr_ELIAS_244.setVisible(false);lyr_EDIFICIO_SOL_NASCENTE_245.setVisible(false);lyr_EDIFICIO_RUA_DO_SOL_246.setVisible(false);lyr_EDIFICIO_RESIDENCIAL_SAO_JOSE_247.setVisible(false);lyr_EDIFICIO_RESIDENCIAL_HOPE_248.setVisible(false);lyr_EDIFICIO_CLIMENE_NOVELINO_249.setVisible(false);lyr_DIOCESE_DE_FRANCA_250.setVisible(false);lyr_DA_VINCI_251.setVisible(false);lyr_CONDOMINIO_RESIDENCIAL_TERRA_NOVA_252.setVisible(false);lyr_CONDOMINIO_II_CITY_PETROPOLIS_253.setVisible(false);lyr_CONDOMINIO_I_CITY_PETROPOLIS_254.setVisible(false);lyr_CHACARA_OLARIA_255.setVisible(false);lyr_CHACARA_BELA_VISTA_256.setVisible(false);lyr_BORDA_DA_MATA_257.setVisible(false);lyr_ALAMO_258.setVisible(false);lyr_ADONIS_1_259.setVisible(false);lyr_ABU_DHABI_260.setVisible(false);lyr_ETAPA_PREVIA_261.setVisible(false);lyr_ETAPA_DIRETRIZ_262.setVisible(false);lyr_ETAPA_DEFINITIVA_263.setVisible(false);lyr_ETAPA_APROVADO_264.setVisible(false);lyr_VESTIARIO_NO_CAMPO_SAO_JORGE_265.setVisible(false);lyr_UBS_SANTA_TEREZINHA_266.setVisible(false);lyr_UBS_SANTA_BARBARA_267.setVisible(false);lyr_UBS_PERES_ELIAS_268.setVisible(false);lyr_UBS_PARQUE_DO_HORTO_269.setVisible(false);lyr_UBS_PALMA_CONSTRUCAO_270.setVisible(false);lyr_REFORMA_POLIESPORTIVO_271.setVisible(false);lyr_REFORMA_MUSEU_272.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_PQ_CONTINENTAL_273.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_JD_PORTINARI_274.setVisible(false);lyr_REFORMA_AREA_DE_LAZER_ESMERALDA_275.setVisible(false);lyr_REFORCO_ESTRUTURAL_COLEGIO_CHAMPAGNAT_276.setVisible(false);lyr_PRONTO_SOCORRO_ALVARO_AZZUZ_277.setVisible(false);lyr_POLICLINICA_278.setVisible(false);lyr_NOVO_NGA_279.setVisible(false);lyr_ESTABILIZACAO_DE_TALUDE_JD_BRASILANDIA_280.setVisible(false);lyr_ESCOLA_JOAO_LIPORONI_281.setVisible(false);lyr_EMEI_IZAURA_CUNHA_NUNES_282.setVisible(false);lyr_DRENAGEM_RUA_GENERAL_CARNEIRO_283.setVisible(false);lyr_DRENAGEM_CORREGO_DOS_BAGRES_284.setVisible(false);lyr_DRENAGEM_CORREGO_CUBATAO_285.setVisible(false);lyr_DRENAGEM_CANAL_JD_PALMEIRAS_286.setVisible(false);lyr_CRECHE_SAMEL_PARK_287.setVisible(false);lyr_CRAS_OESTE_REFORMA_288.setVisible(false);lyr_CRAS_NORTE_REFORMA_289.setVisible(false);lyr_CORPO_DE_BOMBEIROS_CIDADE_NOVA_290.setVisible(false);lyr_CONTENCAO_VIARIA_291.setVisible(false);lyr_CONSTRUCAO_CEPEL_SAO_JOSE_292.setVisible(false);lyr_CONSTRUCAO_CEPEL_JD_CAMBUI_293.setVisible(false);lyr_CAPSI_INFANTIL_CONSTRUCAO_294.setVisible(false);lyr_OBRAS_PUBLICAS_295.setVisible(false);lyr_FBDS_RIOS_DUPLOS_296.setVisible(false);lyr_FBDS_MASSAS_DAGUA_297.setVisible(false);lyr_FBDS_APP_298.setVisible(false);lyr_FBDS_NASCENTES_299.setVisible(false);lyr_FBDS_RIOS_SIMPLES_ZONA_URBANA12739KM_300.setVisible(false);lyr_FBDS_RIOS_SIMPLES_ZONA_RURAL74479KM_301.setVisible(false);lyr_CORPO_HIDRICO_CANAL_FECHADO088KM_302.setVisible(false);lyr_CORPO_HIDRICO_CANAL_ABERTO1252KM_303.setVisible(false);lyr_PARQUE_ZUMBI_DOS_PALMARES_304.setVisible(false);lyr_ATERRO_DAS_MARITACAS_305.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_3_306.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_2_307.setVisible(false);lyr_ATERRO_DAS_MARITACAS_ETAPA_1_308.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_309.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_GEO_ANALITICA_310.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_AVATZ_GAS_311.setVisible(false);lyr_ATERRO_DA_FAZENDA_MUNICIPAL_AVATZ_AGUA_312.setVisible(false);lyr_AREA_B_DA_FAZENDA_MUNICIPAL_313.setVisible(false);lyr_AREA_B_DA_FAZENDA_MUNICIPAL_314.setVisible(false);lyr_PARTE_DA_AREA_G_AVERBADA_315.setVisible(false);lyr_PARTE_DA_AREA_G_A_SER_AVERBADA_316.setVisible(false);lyr_CONJUNTO_HABITACIONAL_317.setVisible(false);lyr_AV_ACESSO_COLEGIO_AGRICOLA_318.setVisible(false);lyr_AREA_N2_319.setVisible(false);lyr_AREA_N1_320.setVisible(false);lyr_AREA_N_321.setVisible(false);lyr_AREA_K_322.setVisible(false);lyr_AREA_J_323.setVisible(false);lyr_AREA_I_324.setVisible(false);lyr_AREA_H_325.setVisible(false);lyr_AREA_G_326.setVisible(false);lyr_AREA_F_327.setVisible(false);lyr_AREA_E_328.setVisible(false);lyr_AREA_D_329.setVisible(false);lyr_AREA_C_330.setVisible(false);lyr_AREA_B_331.setVisible(false);lyr_AREA_A_332.setVisible(false);lyr_PROPOSTO_333.setVisible(false);lyr_EM_FUNCIONAMENTO_334.setVisible(false);lyr_EM_CONSTRUCAO_335.setVisible(false);lyr_DrenagensExistentes_336.setVisible(false);lyr_DRENAGEM_VILLAGIO_DI_FIRENZE_337.setVisible(false);lyr_DRENAGEM_VILLA_SANTA_GIANNA_338.setVisible(false);lyr_DRENAGEM_VILLA_PUCCI_339.setVisible(false);lyr_DRENAGEM_VILLA_DA_MATA_340.setVisible(false);lyr_DRENAGEM_VILA_TOTOLI_341.setVisible(false);lyr_DRENAGEM_VILA_REAL_342.setVisible(false);lyr_DRENAGEM_VILA_DORATTA_343.setVisible(false);lyr_DRENAGEM_SAO_PEDRO_II_344.setVisible(false);lyr_DRENAGEM_SANTA_FE_345.setVisible(false);lyr_DRENAGEM_VEREDAS_DE_FRANCA_346.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ZANETTI_347.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_TELLINI_348.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SINSAUDE_349.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_TOMAZ_350.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_JOAO_BATISTA_351.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SAO_JERONIMO_352.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_SANTA_INES_353.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_QUINTA_DOS_OITIS_354.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_POUSO_ALEGRE_355.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_PARQUE_FLORA_356.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_PALERMO_357.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_MEIRELLES_358.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ITAPUA_359.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_GAIA_360.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_FERRACINI_361.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_FAGGIONI_362.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ECOSTILO_363.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_DOURADO_364.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_BALDASSARI_365.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ANA_HELENA_366.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_AMAZONAS_367.setVisible(false);lyr_DRENAGEM_RESIDENCIAL_ALTO_VILA_APARECIDA_368.setVisible(false);lyr_DRENAGEM_RESID_COLINA_DO_ESPRAIADO_369.setVisible(false);lyr_DRENAGEM_RECREIO_CAMPO_BELO_370.setVisible(false);lyr_DRENAGEM_RECANTO_MENEGHETTI_371.setVisible(false);lyr_DRENAGEM_PROL_VILA_SANTA_TEREZINHA_372.setVisible(false);lyr_DRENAGEM_PROL_VILA_ISABEL_373.setVisible(false);lyr_DRENAGEM_PROL_JARDIM_MARTINS_374.setVisible(false);lyr_DRENAGEM_PROL_JARDIM_DO_EDEN_375.setVisible(false);lyr_DRENAGEM_POLO_IND_ABILIO_NOGUEIRA_376.setVisible(false);lyr_DRENAGEM_PARQUE_UNIVERSITARIO_377.setVisible(false);lyr_DRENAGEM_PARQUE_SANTA_ADELIA_378.setVisible(false);lyr_DRENAGEM_PARQUE_MOEMA_379.setVisible(false);lyr_DRENAGEM_PARQUE_JOAO_LEITE_380.setVisible(false);lyr_DRENAGEM_PARQUE_FRANVILLE_381.setVisible(false);lyr_DRENAGEM_PARQUE_DOS_SABIAS_382.setVisible(false);lyr_DRENAGEM_PARQUE_DOS_COQUEIROS_383.setVisible(false);lyr_DRENAGEM_PARQUE_DAS_ARVORES_384.setVisible(false);lyr_DRENAGEM_PARQUE_CASTELO_385.setVisible(false);lyr_DRENAGEM_PARQUE_BOA_VISTA_386.setVisible(false);lyr_DRENAGEM_PARQ_RESD_SANTA_MARIA_387.setVisible(false);lyr_DRENAGEM_PARAGON_388.setVisible(false);lyr_DRENAGEM_NAIR_RETUSSI_I_389.setVisible(false);lyr_DRENAGEM_JOAO_LIPORONI_390.setVisible(false);lyr_DRENAGEM_JARDIM_SIMOES_391.setVisible(false);lyr_DRENAGEM_JARDIM_SAO_LUIZ_392.setVisible(false);lyr_DRENAGEM_JARDIM_SAO_GABRIEL_393.setVisible(false);lyr_DRENAGEM_JARDIM_SANTA_LUCIA_394.setVisible(false);lyr_DRENAGEM_JARDIM_SANTA_BARBARA_395.setVisible(false);lyr_DRENAGEM_JARDIM_PULICANO_396.setVisible(false);lyr_DRENAGEM_JARDIM_PORTINARI_397.setVisible(false);lyr_DRENAGEM_JARDIM_PIRATININGA_398.setVisible(false);lyr_DRENAGEM_JARDIM_PAULO_ARCHETTI_399.setVisible(false);lyr_DRENAGEM_JARDIM_PAULISTANO_400.setVisible(false);lyr_DRENAGEM_JARDIM_PALMA_401.setVisible(false);lyr_DRENAGEM_JARDIM_NOSSA_SENHORA_DAS_GRACAS_402.setVisible(false);lyr_DRENAGEM_JARDIM_NOEMIA_403.setVisible(false);lyr_DRENAGEM_JARDIM_NATAL_404.setVisible(false);lyr_DRENAGEM_JARDIM_MARTINS_405.setVisible(false);lyr_DRENAGEM_JARDIM_MARIA_LUIZA_406.setVisible(false);lyr_DRENAGEM_JARDIM_LIBANO_407.setVisible(false);lyr_DRENAGEM_JARDIM_IPANEMA_408.setVisible(false);lyr_DRENAGEM_JARDIM_BUENO_409.setVisible(false);lyr_DRENAGEM_JARDIM_BOTANICO_410.setVisible(false);lyr_DRENAGEM_JARDIM_BARAO_411.setVisible(false);lyr_DRENAGEM_JARDIM_AVIACAO_412.setVisible(false);lyr_DRENAGEM_JARDIM_ARIZONA_II_413.setVisible(false);lyr_DRENAGEM_JARDIM_ARIZONA_I_414.setVisible(false);lyr_DRENAGEM_JARDIM_AEROPORTO_II_415.setVisible(false);lyr_DRENAGEM_INDUSTRIAL_BOM_JARDIM_416.setVisible(false);lyr_DRENAGEM_GRAMADOS_I_417.setVisible(false);lyr_DRENAGEM_FRANCA_POLO_CLUBE_418.setVisible(false);lyr_DRENAGEM_DOMINGOS_JARDINI_419.setVisible(false);lyr_DRENAGEM_DINFRA_II_420.setVisible(false);lyr_DRENAGEM_CITY_PETROPOLIS_421.setVisible(false);lyr_DRENAGEM_ATLANTA_PARK_422.setVisible(false);lyr_DRENAGEM_ANA_DOROTHEA_423.setVisible(false);lyr_DRENAGEM_ALTO_DA_FAZENDA_424.setVisible(false);lyr_REGIAO_SUL_425.setVisible(false);lyr_REGIAO_OESTE_426.setVisible(false);lyr_REGIAO_NORTE_427.setVisible(false);lyr_REGIAO_LESTE_428.setVisible(false);lyr_BAIRROS_429.setVisible(false);lyr_VOCOROCAS27UNID_430.setVisible(false);lyr_LOCAIS_DE_DIFICIL_ACESSO12UNID_431.setVisible(false);lyr_CONTEINERES286UNID_432.setVisible(false);lyr_ARVORES_IMUNE_AO_CORTE9UNID_433.setVisible(false);lyr_ACADEMIAS_AO_AR_LIVRE84UNID_434.setVisible(false);lyr_SERVICO_DE_SAUDE21UNID_435.setVisible(false);lyr_RECICLAVEIS15UNID_436.setVisible(false);lyr_PNEUS1UNID_437.setVisible(false);lyr_PILHAS_E_BATERIAS17UNID_438.setVisible(false);lyr_PERIGOSOS1UNID_439.setVisible(false);lyr_OLEO_LUBRIFICANTE1UNID_440.setVisible(false);lyr_OLEO_DE_COZINHA5UNID_441.setVisible(false);lyr_MASSA_VERDE1UNID_442.setVisible(false);lyr_MADEIRAS1UNID_443.setVisible(false);lyr_LATAS_DE_TINTA2UNID_444.setVisible(false);lyr_LAMPADAS4UNID_445.setVisible(false);lyr_INSERVIVEIS4UNID_446.setVisible(false);lyr_GESSO1UNID_447.setVisible(false);lyr_EMBALAGENS_AGROTOXICO1UNID_448.setVisible(false);lyr_ELETRONICOS3UNID_449.setVisible(false);lyr_COURO1UNID_450.setVisible(false);lyr_CONSTRUCAO_CIVIL7UNID_451.setVisible(false);lyr_CHAPAS_DE_RAIO_X1UNID_452.setVisible(false);lyr_ZONA_URBANA_4_453.setVisible(false);lyr_ZONA_URBANA_3_454.setVisible(false);lyr_ZONA_URBANA_2_455.setVisible(false);lyr_ZONA_URBANA_1_456.setVisible(false);lyr_ZONA_RURAL_SUL_9_457.setVisible(false);lyr_ZONA_RURAL_SUL_8_458.setVisible(false);lyr_ZONA_RURAL_SUL_7_459.setVisible(false);lyr_ZONA_RURAL_SUL_6_460.setVisible(false);lyr_ZONA_RURAL_SUL_5_461.setVisible(false);lyr_ZONA_RURAL_SUL_4_462.setVisible(false);lyr_ZONA_RURAL_SUL_3_463.setVisible(false);lyr_ZONA_RURAL_SUL_2_464.setVisible(false);lyr_ZONA_RURAL_SUL_10_465.setVisible(false);lyr_ZONA_RURAL_SUL_1_466.setVisible(false);lyr_ZONA_RURAL_NORTE_8_467.setVisible(false);lyr_ZONA_RURAL_NORTE_7_468.setVisible(false);lyr_ZONA_RURAL_NORTE_6_469.setVisible(false);lyr_ZONA_RURAL_NORTE_5_470.setVisible(false);lyr_ZONA_RURAL_NORTE_4_471.setVisible(false);lyr_ZONA_RURAL_NORTE_3_472.setVisible(false);lyr_ZONA_RURAL_NORTE_2_473.setVisible(false);lyr_ZONA_RURAL_NORTE_1_474.setVisible(false);lyr_PROTECAO_AERODROMO_475.setVisible(false);lyr_HELIPONTO_HOSPITAL_REGIONAL_476.setVisible(false);lyr_HELIPONTO_EDIFICIO_PRIME_477.setVisible(false);lyr_CLASSE_VB_478.setVisible(false);lyr_CLASSE_VA_479.setVisible(false);lyr_CLASSE_IVC_480.setVisible(false);lyr_CLASSE_IVB_481.setVisible(false);lyr_CLASSE_IVA_482.setVisible(false);lyr_CLASSE_IIIC_483.setVisible(false);lyr_CLASSE_IIIB_484.setVisible(false);lyr_CLASSE_IIIA_485.setVisible(false);lyr_CLASSE_II_486.setVisible(false);lyr_CLASSE_I_487.setVisible(false);lyr_CAR_RESERVA_LEGAL_FRANCA_488.setVisible(false);lyr_CAR_AREA_IMOVEL_489.setVisible(false);lyr_SOBRA_DE_AREA2UNID79919M_490.setVisible(false);lyr_LOTEAMENTO_FECHADO150UNID70793681M_491.setVisible(false);lyr_LOTE_EMDEF10UNID218783M_492.setVisible(false);lyr_LOTE_EMDEF_493.setVisible(false);lyr_LOTE_COM_EDIFICACAO20UNID508062M_494.setVisible(false);lyr_LOTE_COM_EDIFICACAO_495.setVisible(false);lyr_LOTE252UNID7530210M_496.setVisible(false);lyr_LOTE_497.setVisible(false);lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498.setVisible(false);lyr_LEILAO_PROCESSO_7954202537_499.setVisible(false);lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500.setVisible(false);lyr_LEILAO_PROCESSO_26525202569_501.setVisible(false);lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502.setVisible(false);lyr_LEILAO_PROCESSO_21986202545_503.setVisible(false);lyr_LEILAO_HOMOLOGADO4UNID334770M_504.setVisible(false);lyr_LEILAO_HOMOLOGADO_505.setVisible(false);lyr_AREA_VERDE2019UNID845340924M_506.setVisible(false);lyr_AREA_PATRIMONIAL69UNID121924073M_507.setVisible(false);lyr_AREA_INSTITUCIONAL358UNID205918278M_508.setVisible(false);lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509.setVisible(false);lyr_APP149UNID223091507M_510.setVisible(false);lyr_TRPRL_CETESB_511.setVisible(false);lyr_TRPRL_CETESB_512.setVisible(false);lyr_TCRA_MUNICIPAL_513.setVisible(false);lyr_TCRA_MUNICIPAL_514.setVisible(false);lyr_TCRA_CETESB_PARCELAMENTO_515.setVisible(false);lyr_TCRA_CETESB_PARCELAMENTO_516.setVisible(false);lyr_TCRA_CETESB_517.setVisible(false);lyr_TCRA_CETESB_518.setVisible(false);lyr_TAC_MP_519.setVisible(false);lyr_TAC_MP_520.setVisible(false);lyr_PLANTIO_VOLUNTARIO_521.setVisible(false);lyr_PLANTIO_VOLUNTARIO_522.setVisible(false);lyr_ANUENCIA_523.setVisible(false);lyr_ANUENCIA_524.setVisible(false);lyr_AIIPA_CETESB_525.setVisible(false);lyr_AIIPA_CETESB_526.setVisible(false);lyr_ACAO_CIVIL_PUBLICA_527.setVisible(false);lyr_ACAO_CIVIL_PUBLICA_528.setVisible(false);
+var layersList = [group_ZONA_CARTOGRAFICA,group_ZONEAMENTO_AMBIENTAL_BACIA_DO_RIO_CANOAS,group_ZONEAMENTO,group_SISTEMA_VIARIO,group_SECRETARIA_SAUDE,group_SECRETARIA_ESPORTE_CULTURA,group_SECRETARIA_EDUCACAO,group_RODOVIAS_E_ESTRADAS,group_REURB,group_PROJETOS_PUBLICOS,group_PROGRAMA_ADOTE_UMA_PRACA,group_PONTOS_VICIADOS,group_PARQUES_DE_FRANCA,group_PARCELAMENTO_DO_SOLO,group_OBRAS_PUBLICAS,group_HIDROGRAFIA_FBDS,group_GERENCIAMENTO_DE_AREAS_CONTAMINADAS,group_FAZENDA_MUNICIPAL_POUSO_ALTO,group_ECOPONTOS,group_DRENAGEM,group_DIVISAO_TERRITORIAL_MUNICIPAL,group_DIVERSOS,group_DESCARTE_CORRETO_DE_RESIDUOS,group_DECLIVIDADE,group_CONTROLE_AEREO,group_CLASSES_DE_RISCO_IPT,group_CAR,group_AREAS_PUBLICAS,group_AREAS_DE_COMPENSACAO_AMBIENTAL];
 lyr_LIMITE_MUNICIPAL_3.set('fieldAliases', {'fid': 'fid', 'CD_MUN': 'CD_MUN', 'NM_MUN': 'NM_MUN', 'CD_RGI': 'CD_RGI', 'NM_RGI': 'NM_RGI', 'CD_RGINT': 'CD_RGINT', 'NM_RGINT': 'NM_RGINT', 'CD_UF': 'CD_UF', 'NM_UF': 'NM_UF', 'SIGLA_UF': 'SIGLA_UF', 'CD_REGIA': 'CD_REGIA', 'NM_REGIA': 'NM_REGIA', 'SIGLA_RG': 'SIGLA_RG', 'CD_CONCU': 'CD_CONCU', 'NM_CONCU': 'NM_CONCU', 'AREA_KM2': 'AREA_KM2', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
 lyr_BACIA_RIO_CANOAS_LC_432_2024_4.set('fieldAliases', {'fid': 'fid', 'NOME': 'NOME', 'AREA_KM2': 'AREA_KM2', });
 lyr_BACIA_RIO_CANOAS_LC_100_2006_5.set('fieldAliases', {'fid': 'fid', 'NOME': 'NOME', 'AREA_KM2': 'AREA_KM2', });
@@ -10409,77 +9917,45 @@ lyr_CLASSE_II_486.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'Classe', 'RISCO_
 lyr_CLASSE_I_487.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'Classe', 'RISCO_DE_EROSAO': 'RISCO_DE_EROSAO', 'SUSCETIBILIDADE_DO_SOLO': 'SUSCETIBILIDADE_DO_SOLO', 'USO_DO_SOLO': 'USO_DO_SOLO', 'SETORES_DO_RELEVO': 'SETORES_DO_RELEVO', 'SOLOS_PREDOMINANTES': 'SOLOS_PREDOMINANTES', 'SUBSTRATO_ROCHOSO': 'SUBSTRATO_ROCHOSO', 'PROCESSOS_EROSIVOS_EXISTENTES': 'PROCESSOS_EROSIVOS_EXISTENTES', 'RECOMENDACOES_PARA_OCUPACAO_URBANA': 'RECOMENDACOES_PARA_OCUPACAO_URBANA', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
 lyr_CAR_RESERVA_LEGAL_FRANCA_488.set('fieldAliases', {'fid': 'fid', 'id': 'id', 'cod_imovel': 'cod_imovel', 'cod_estado': 'cod_estado', 'municipio': 'municipio', 'nom_tema': 'nom_tema', 'des_condic': 'des_condic', 'ind_status': 'ind_status', 'num_area': 'num_area', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
 lyr_CAR_AREA_IMOVEL_489.set('fieldAliases', {'fid': 'fid', 'cod_tema': 'cod_tema', 'nom_tema': 'nom_tema', 'cod_imovel': 'cod_imovel', 'mod_fiscal': 'mod_fiscal', 'num_area': 'num_area', 'ind_status': 'ind_status', 'ind_tipo': 'ind_tipo', 'des_condic': 'des_condic', 'municipio': 'municipio', 'cod_estado': 'cod_estado', 'dat_criaca': 'dat_criaca', 'dat_atuali': 'dat_atuali', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_S_S_2_490.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_S_S_1_491.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_S_C_492.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_R_493.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_ID_494.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_I_495.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_ED_496.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_E_497.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_CD_498.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_R_C_499.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ZONAPRESSAO_500.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ABASTECIMENTO_501.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_REDE_EXIST_2_502.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_REDE_EXIST_1_503.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_REDE_ABAND_504.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_9_505.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_8_506.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_7_507.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_6_508.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_5_509.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_4_510.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_3_511.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_2_512.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_2_1_513.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_1_4_514.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_1_3_515.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_1_2_516.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ELEMENTO_1_1_517.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ADU_PROJ_518.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ADU_EXIST_519.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_A_ADU_ABAND_520.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'REDE': 'REDE', 'ANO': 'ANO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_IP_ILUMINACAO_PUBLICA_521.set('fieldAliases', {'fid': 'fid', 'COORD_X': 'COORD_X', 'COORD_Y': 'COORD_Y', 'LEGENDA': 'LEGENDA', 'INSTALACAO': 'INSTALACAO', 'QUANT_DE_LUMINARIAS': 'QUANT_DE_LUMINARIAS', 'LAMPADA_POR_LUMINARIA': 'LAMPADA_POR_LUMINARIA', 'TIPO_DE_BRACO': 'TIPO_DE_BRACO', 'TIPO_DE_LAMPADA': 'TIPO_DE_LAMPADA', 'POTENCIA_DA_LAMPADA_W': 'POTENCIA_DA_LAMPADA_W', 'REATOR_W': 'REATOR_W', 'TIPO_DE_LUMINARIA': 'TIPO_DE_LUMINARIA', 'ANOTA': 'ANOTA', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_SOBRA_DE_AREA2UNID79919M_522.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTEAMENTO_FECHADO150UNID70793681M_523.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE_EMDEF10UNID218783M_524.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE_EMDEF_525.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE_COM_EDIFICACAO20UNID508062M_526.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE_COM_EDIFICACAO_527.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE252UNID7530210M_528.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LOTE_529.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_7954202537_531.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_26525202569_533.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_PROCESSO_21986202545_535.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_HOMOLOGADO4UNID334770M_536.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_LEILAO_HOMOLOGADO_537.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_AREA_VERDE2019UNID845340924M_538.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_AREA_PATRIMONIAL69UNID121924073M_539.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_AREA_INSTITUCIONAL358UNID205918278M_540.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_APP149UNID223091507M_542.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
-lyr_TRPRL_CETESB_543.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TRPRL_CETESB_544.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_MUNICIPAL_545.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_MUNICIPAL_546.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_CETESB_PARCELAMENTO_547.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_CETESB_PARCELAMENTO_548.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_CETESB_549.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TCRA_CETESB_550.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TAC_MP_551.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_TAC_MP_552.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_PLANTIO_VOLUNTARIO_553.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_PLANTIO_VOLUNTARIO_554.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ANUENCIA_555.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ANUENCIA_556.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_AIIPA_CETESB_557.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_AIIPA_CETESB_558.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ACAO_CIVIL_PUBLICA_559.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
-lyr_ACAO_CIVIL_PUBLICA_560.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_SOBRA_DE_AREA2UNID79919M_490.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTEAMENTO_FECHADO150UNID70793681M_491.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE_EMDEF10UNID218783M_492.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE_EMDEF_493.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE_COM_EDIFICACAO20UNID508062M_494.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE_COM_EDIFICACAO_495.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE252UNID7530210M_496.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LOTE_497.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_7954202537_499.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_26525202569_501.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_PROCESSO_21986202545_503.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_HOMOLOGADO4UNID334770M_504.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_LEILAO_HOMOLOGADO_505.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'DESCRICAO': 'DESCRICAO', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'SUBCLASSE': 'SUBCLASSE', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_AREA_VERDE2019UNID845340924M_506.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_AREA_PATRIMONIAL69UNID121924073M_507.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_AREA_INSTITUCIONAL358UNID205918278M_508.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DATA_INCLUSAO': 'DATA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_APP149UNID223091507M_510.set('fieldAliases', {'fid': 'fid', 'CLASSE': 'CLASSE', 'BAIRRO': 'BAIRRO', 'CADASTRO_IMOBILIARIO': 'CADASTRO_IMOBILIARIO', 'SUBCLASSE': 'SUBCLASSE', 'DESCRICAO': 'DESCRICAO', 'AREA_M2': 'AREA_M2', 'DADA_INCLUSAO': 'DADA_INCLUSAO', 'STATUS': 'STATUS', 'PROCESSO': 'PROCESSO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'SECRETARIA': 'SECRETARIA', });
+lyr_TRPRL_CETESB_511.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TRPRL_CETESB_512.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_MUNICIPAL_513.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_MUNICIPAL_514.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_CETESB_PARCELAMENTO_515.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_CETESB_PARCELAMENTO_516.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_CETESB_517.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TCRA_CETESB_518.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TAC_MP_519.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_TAC_MP_520.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_PLANTIO_VOLUNTARIO_521.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_PLANTIO_VOLUNTARIO_522.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_ANUENCIA_523.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_ANUENCIA_524.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_AIIPA_CETESB_525.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_AIIPA_CETESB_526.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_ACAO_CIVIL_PUBLICA_527.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
+lyr_ACAO_CIVIL_PUBLICA_528.set('fieldAliases', {'fid': 'fid', 'COMPROMISSO': 'COMPROMISSO', 'AREA_M2': 'AREA_M2', 'QUANTIDADE': 'QUANTIDADE', 'PROCESSO_MUNICIPAL': 'PROCESSO_MUNICIPAL', 'DOCUMENTO': 'DOCUMENTO', 'IC': 'IC', 'PROCESSO_CETESB': 'PROCESSO_CETESB', 'SITUACAO': 'SITUACAO', 'AUTORIZACAO': 'AUTORIZACAO', 'MATRICULA': 'MATRICULA', 'DESCRICAO': 'DESCRICAO', 'NOME': 'NOME', 'PROJETO': 'PROJETO', 'ORCAMENTO': 'ORCAMENTO', 'LICITACAO': 'LICITACAO', 'STATUS': 'STATUS', 'SECRETARIA': 'SECRETARIA', });
 lyr_LIMITE_MUNICIPAL_3.set('fieldImages', {'fid': 'TextEdit', 'CD_MUN': 'TextEdit', 'NM_MUN': 'TextEdit', 'CD_RGI': 'TextEdit', 'NM_RGI': 'TextEdit', 'CD_RGINT': 'TextEdit', 'NM_RGINT': 'TextEdit', 'CD_UF': 'TextEdit', 'NM_UF': 'TextEdit', 'SIGLA_UF': 'TextEdit', 'CD_REGIA': 'TextEdit', 'NM_REGIA': 'TextEdit', 'SIGLA_RG': 'TextEdit', 'CD_CONCU': 'TextEdit', 'NM_CONCU': 'TextEdit', 'AREA_KM2': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
 lyr_BACIA_RIO_CANOAS_LC_432_2024_4.set('fieldImages', {'fid': 'TextEdit', 'NOME': '', 'AREA_KM2': '', });
 lyr_BACIA_RIO_CANOAS_LC_100_2006_5.set('fieldImages', {'fid': 'TextEdit', 'NOME': '', 'AREA_KM2': '', });
@@ -10967,77 +10443,45 @@ lyr_CLASSE_II_486.set('fieldImages', {'fid': 'TextEdit', 'CLASSE': 'TextEdit', '
 lyr_CLASSE_I_487.set('fieldImages', {'fid': 'TextEdit', 'CLASSE': 'TextEdit', 'RISCO_DE_EROSAO': 'TextEdit', 'SUSCETIBILIDADE_DO_SOLO': 'TextEdit', 'USO_DO_SOLO': 'TextEdit', 'SETORES_DO_RELEVO': 'TextEdit', 'SOLOS_PREDOMINANTES': 'TextEdit', 'SUBSTRATO_ROCHOSO': 'TextEdit', 'PROCESSOS_EROSIVOS_EXISTENTES': 'TextEdit', 'RECOMENDACOES_PARA_OCUPACAO_URBANA': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
 lyr_CAR_RESERVA_LEGAL_FRANCA_488.set('fieldImages', {'fid': 'TextEdit', 'id': 'TextEdit', 'cod_imovel': 'TextEdit', 'cod_estado': 'TextEdit', 'municipio': 'TextEdit', 'nom_tema': 'TextEdit', 'des_condic': 'TextEdit', 'ind_status': 'TextEdit', 'num_area': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
 lyr_CAR_AREA_IMOVEL_489.set('fieldImages', {'fid': 'TextEdit', 'cod_tema': 'TextEdit', 'nom_tema': 'TextEdit', 'cod_imovel': 'TextEdit', 'mod_fiscal': 'TextEdit', 'num_area': 'TextEdit', 'ind_status': 'TextEdit', 'ind_tipo': 'TextEdit', 'des_condic': 'TextEdit', 'municipio': 'TextEdit', 'cod_estado': 'TextEdit', 'dat_criaca': 'TextEdit', 'dat_atuali': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_S_S_2_490.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_S_S_1_491.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_S_C_492.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_R_493.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_ID_494.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_I_495.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_ED_496.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_E_497.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_CD_498.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_R_C_499.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ZONAPRESSAO_500.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ABASTECIMENTO_501.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_REDE_EXIST_2_502.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_REDE_EXIST_1_503.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_REDE_ABAND_504.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_9_505.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_8_506.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_7_507.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_6_508.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_5_509.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_4_510.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_3_511.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_2_512.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_2_1_513.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_1_4_514.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_1_3_515.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_1_2_516.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ELEMENTO_1_1_517.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ADU_PROJ_518.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ADU_EXIST_519.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_A_ADU_ABAND_520.set('fieldImages', {'fid': '', 'CLASSE': '', 'REDE': '', 'ANO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_IP_ILUMINACAO_PUBLICA_521.set('fieldImages', {'fid': 'TextEdit', 'COORD_X': '', 'COORD_Y': '', 'LEGENDA': '', 'INSTALACAO': '', 'QUANT_DE_LUMINARIAS': '', 'LAMPADA_POR_LUMINARIA': '', 'TIPO_DE_BRACO': '', 'TIPO_DE_LAMPADA': '', 'POTENCIA_DA_LAMPADA_W': '', 'REATOR_W': '', 'TIPO_DE_LUMINARIA': '', 'ANOTA': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_SOBRA_DE_AREA2UNID79919M_522.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTEAMENTO_FECHADO150UNID70793681M_523.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE_EMDEF10UNID218783M_524.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE_EMDEF_525.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE_COM_EDIFICACAO20UNID508062M_526.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE_COM_EDIFICACAO_527.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE252UNID7530210M_528.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LOTE_529.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_7954202537_531.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_26525202569_533.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_PROCESSO_21986202545_535.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_HOMOLOGADO4UNID334770M_536.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_LEILAO_HOMOLOGADO_537.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_AREA_VERDE2019UNID845340924M_538.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_AREA_PATRIMONIAL69UNID121924073M_539.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_AREA_INSTITUCIONAL358UNID205918278M_540.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541.set('fieldImages', {'fid': 'TextEdit', 'CLASSE': 'TextEdit', 'BAIRRO': 'TextEdit', 'CADASTRO_IMOBILIARIO': 'TextEdit', 'SUBCLASSE': 'TextEdit', 'DESCRICAO': 'TextEdit', 'AREA_M2': 'TextEdit', 'DATA_INCLUSAO': 'DateTime', 'STATUS': 'TextEdit', 'PROCESSO': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_APP149UNID223091507M_542.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
-lyr_TRPRL_CETESB_543.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TRPRL_CETESB_544.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_MUNICIPAL_545.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_MUNICIPAL_546.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_CETESB_PARCELAMENTO_547.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_CETESB_PARCELAMENTO_548.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_CETESB_549.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TCRA_CETESB_550.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TAC_MP_551.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_TAC_MP_552.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_PLANTIO_VOLUNTARIO_553.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_PLANTIO_VOLUNTARIO_554.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ANUENCIA_555.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ANUENCIA_556.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_AIIPA_CETESB_557.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_AIIPA_CETESB_558.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ACAO_CIVIL_PUBLICA_559.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
-lyr_ACAO_CIVIL_PUBLICA_560.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_SOBRA_DE_AREA2UNID79919M_490.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTEAMENTO_FECHADO150UNID70793681M_491.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE_EMDEF10UNID218783M_492.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE_EMDEF_493.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE_COM_EDIFICACAO20UNID508062M_494.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE_COM_EDIFICACAO_495.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE252UNID7530210M_496.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LOTE_497.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_7954202537_499.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_26525202569_501.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_PROCESSO_21986202545_503.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_HOMOLOGADO4UNID334770M_504.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_LEILAO_HOMOLOGADO_505.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'DESCRICAO': '', 'DATA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'SUBCLASSE': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_AREA_VERDE2019UNID845340924M_506.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_AREA_PATRIMONIAL69UNID121924073M_507.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_AREA_INSTITUCIONAL358UNID205918278M_508.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509.set('fieldImages', {'fid': 'TextEdit', 'CLASSE': 'TextEdit', 'BAIRRO': 'TextEdit', 'CADASTRO_IMOBILIARIO': 'TextEdit', 'SUBCLASSE': 'TextEdit', 'DESCRICAO': 'TextEdit', 'AREA_M2': 'TextEdit', 'DATA_INCLUSAO': 'DateTime', 'STATUS': 'TextEdit', 'PROCESSO': 'TextEdit', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_APP149UNID223091507M_510.set('fieldImages', {'fid': '', 'CLASSE': '', 'BAIRRO': '', 'CADASTRO_IMOBILIARIO': '', 'SUBCLASSE': '', 'DESCRICAO': '', 'AREA_M2': '', 'DADA_INCLUSAO': '', 'STATUS': '', 'PROCESSO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'SECRETARIA': '', });
+lyr_TRPRL_CETESB_511.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TRPRL_CETESB_512.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_MUNICIPAL_513.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_MUNICIPAL_514.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_CETESB_PARCELAMENTO_515.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_CETESB_PARCELAMENTO_516.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_CETESB_517.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TCRA_CETESB_518.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TAC_MP_519.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_TAC_MP_520.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_PLANTIO_VOLUNTARIO_521.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_PLANTIO_VOLUNTARIO_522.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_ANUENCIA_523.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_ANUENCIA_524.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_AIIPA_CETESB_525.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_AIIPA_CETESB_526.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_ACAO_CIVIL_PUBLICA_527.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
+lyr_ACAO_CIVIL_PUBLICA_528.set('fieldImages', {'fid': '', 'COMPROMISSO': '', 'AREA_M2': '', 'QUANTIDADE': '', 'PROCESSO_MUNICIPAL': '', 'DOCUMENTO': '', 'IC': '', 'PROCESSO_CETESB': '', 'SITUACAO': '', 'AUTORIZACAO': '', 'MATRICULA': '', 'DESCRICAO': '', 'NOME': '', 'PROJETO': '', 'ORCAMENTO': '', 'LICITACAO': '', 'STATUS': '', 'SECRETARIA': '', });
 lyr_LIMITE_MUNICIPAL_3.set('fieldLabels', {'fid': 'inline label - visible with data', 'CD_MUN': 'inline label - visible with data', 'NM_MUN': 'inline label - visible with data', 'CD_RGI': 'inline label - visible with data', 'NM_RGI': 'inline label - visible with data', 'CD_RGINT': 'inline label - visible with data', 'NM_RGINT': 'inline label - visible with data', 'CD_UF': 'inline label - visible with data', 'NM_UF': 'inline label - visible with data', 'SIGLA_UF': 'inline label - visible with data', 'CD_REGIA': 'inline label - visible with data', 'NM_REGIA': 'inline label - visible with data', 'SIGLA_RG': 'inline label - visible with data', 'CD_CONCU': 'inline label - visible with data', 'NM_CONCU': 'inline label - visible with data', 'AREA_KM2': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
 lyr_BACIA_RIO_CANOAS_LC_432_2024_4.set('fieldLabels', {'fid': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'AREA_KM2': 'inline label - visible with data', });
 lyr_BACIA_RIO_CANOAS_LC_100_2006_5.set('fieldLabels', {'fid': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'AREA_KM2': 'inline label - visible with data', });
@@ -11525,77 +10969,45 @@ lyr_CLASSE_II_486.set('fieldLabels', {'fid': 'inline label - visible with data',
 lyr_CLASSE_I_487.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'RISCO_DE_EROSAO': 'inline label - visible with data', 'SUSCETIBILIDADE_DO_SOLO': 'inline label - visible with data', 'USO_DO_SOLO': 'inline label - visible with data', 'SETORES_DO_RELEVO': 'inline label - visible with data', 'SOLOS_PREDOMINANTES': 'inline label - visible with data', 'SUBSTRATO_ROCHOSO': 'inline label - visible with data', 'PROCESSOS_EROSIVOS_EXISTENTES': 'inline label - visible with data', 'RECOMENDACOES_PARA_OCUPACAO_URBANA': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
 lyr_CAR_RESERVA_LEGAL_FRANCA_488.set('fieldLabels', {'fid': 'inline label - visible with data', 'id': 'inline label - visible with data', 'cod_imovel': 'inline label - visible with data', 'cod_estado': 'inline label - visible with data', 'municipio': 'inline label - visible with data', 'nom_tema': 'inline label - visible with data', 'des_condic': 'inline label - visible with data', 'ind_status': 'inline label - visible with data', 'num_area': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
 lyr_CAR_AREA_IMOVEL_489.set('fieldLabels', {'fid': 'inline label - visible with data', 'cod_tema': 'inline label - visible with data', 'nom_tema': 'inline label - visible with data', 'cod_imovel': 'inline label - visible with data', 'mod_fiscal': 'inline label - visible with data', 'num_area': 'inline label - visible with data', 'ind_status': 'inline label - visible with data', 'ind_tipo': 'inline label - visible with data', 'des_condic': 'inline label - visible with data', 'municipio': 'inline label - visible with data', 'cod_estado': 'inline label - visible with data', 'dat_criaca': 'inline label - visible with data', 'dat_atuali': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_S_S_2_490.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_S_S_1_491.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_S_C_492.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_R_493.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_ID_494.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_I_495.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_ED_496.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_E_497.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_CD_498.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_R_C_499.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ZONAPRESSAO_500.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ABASTECIMENTO_501.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_REDE_EXIST_2_502.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_REDE_EXIST_1_503.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_REDE_ABAND_504.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_9_505.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_8_506.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_7_507.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_6_508.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_5_509.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_4_510.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_3_511.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_2_512.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_2_1_513.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_1_4_514.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_1_3_515.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_1_2_516.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ELEMENTO_1_1_517.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ADU_PROJ_518.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ADU_EXIST_519.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_A_ADU_ABAND_520.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'REDE': 'inline label - visible with data', 'ANO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_IP_ILUMINACAO_PUBLICA_521.set('fieldLabels', {'fid': 'inline label - visible with data', 'COORD_X': 'inline label - visible with data', 'COORD_Y': 'inline label - visible with data', 'LEGENDA': 'inline label - visible with data', 'INSTALACAO': 'inline label - visible with data', 'QUANT_DE_LUMINARIAS': 'inline label - visible with data', 'LAMPADA_POR_LUMINARIA': 'inline label - visible with data', 'TIPO_DE_BRACO': 'inline label - visible with data', 'TIPO_DE_LAMPADA': 'inline label - visible with data', 'POTENCIA_DA_LAMPADA_W': 'inline label - visible with data', 'REATOR_W': 'inline label - visible with data', 'TIPO_DE_LUMINARIA': 'inline label - visible with data', 'ANOTA': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_SOBRA_DE_AREA2UNID79919M_522.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTEAMENTO_FECHADO150UNID70793681M_523.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE_EMDEF10UNID218783M_524.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE_EMDEF_525.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE_COM_EDIFICACAO20UNID508062M_526.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE_COM_EDIFICACAO_527.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE252UNID7530210M_528.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LOTE_529.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_530.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_7954202537_531.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_2652520256922UNID352000M_532.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_26525202569_533.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_534.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_PROCESSO_21986202545_535.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_HOMOLOGADO4UNID334770M_536.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_LEILAO_HOMOLOGADO_537.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AREA_VERDE2019UNID845340924M_538.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AREA_PATRIMONIAL69UNID121924073M_539.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AREA_INSTITUCIONAL358UNID205918278M_540.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_541.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_APP149UNID223091507M_542.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TRPRL_CETESB_543.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TRPRL_CETESB_544.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_MUNICIPAL_545.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_MUNICIPAL_546.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_CETESB_PARCELAMENTO_547.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_CETESB_PARCELAMENTO_548.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_CETESB_549.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TCRA_CETESB_550.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TAC_MP_551.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_TAC_MP_552.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_PLANTIO_VOLUNTARIO_553.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_PLANTIO_VOLUNTARIO_554.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ANUENCIA_555.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ANUENCIA_556.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AIIPA_CETESB_557.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_AIIPA_CETESB_558.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ACAO_CIVIL_PUBLICA_559.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ACAO_CIVIL_PUBLICA_560.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
-lyr_ACAO_CIVIL_PUBLICA_560.on('precompose', function(evt) {
+lyr_SOBRA_DE_AREA2UNID79919M_490.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTEAMENTO_FECHADO150UNID70793681M_491.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE_EMDEF10UNID218783M_492.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE_EMDEF_493.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE_COM_EDIFICACAO20UNID508062M_494.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE_COM_EDIFICACAO_495.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE252UNID7530210M_496.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LOTE_497.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_7954202537196UNID3239123M_498.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_7954202537_499.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_2652520256922UNID352000M_500.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_26525202569_501.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_2198620254518UNID2092083M_502.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_PROCESSO_21986202545_503.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_HOMOLOGADO4UNID334770M_504.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_LEILAO_HOMOLOGADO_505.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AREA_VERDE2019UNID845340924M_506.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AREA_PATRIMONIAL69UNID121924073M_507.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AREA_INSTITUCIONAL358UNID205918278M_508.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AREA_DE_USO_ESPECIAL280UNID271349968M_509.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DATA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_APP149UNID223091507M_510.set('fieldLabels', {'fid': 'inline label - visible with data', 'CLASSE': 'inline label - visible with data', 'BAIRRO': 'inline label - visible with data', 'CADASTRO_IMOBILIARIO': 'inline label - visible with data', 'SUBCLASSE': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'DADA_INCLUSAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'PROCESSO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TRPRL_CETESB_511.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TRPRL_CETESB_512.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_MUNICIPAL_513.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_MUNICIPAL_514.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_CETESB_PARCELAMENTO_515.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_CETESB_PARCELAMENTO_516.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_CETESB_517.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TCRA_CETESB_518.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TAC_MP_519.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_TAC_MP_520.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_PLANTIO_VOLUNTARIO_521.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_PLANTIO_VOLUNTARIO_522.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_ANUENCIA_523.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_ANUENCIA_524.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AIIPA_CETESB_525.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_AIIPA_CETESB_526.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_ACAO_CIVIL_PUBLICA_527.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_ACAO_CIVIL_PUBLICA_528.set('fieldLabels', {'fid': 'inline label - visible with data', 'COMPROMISSO': 'inline label - visible with data', 'AREA_M2': 'inline label - visible with data', 'QUANTIDADE': 'inline label - visible with data', 'PROCESSO_MUNICIPAL': 'inline label - visible with data', 'DOCUMENTO': 'inline label - visible with data', 'IC': 'inline label - visible with data', 'PROCESSO_CETESB': 'inline label - visible with data', 'SITUACAO': 'inline label - visible with data', 'AUTORIZACAO': 'inline label - visible with data', 'MATRICULA': 'inline label - visible with data', 'DESCRICAO': 'inline label - visible with data', 'NOME': 'inline label - visible with data', 'PROJETO': 'inline label - visible with data', 'ORCAMENTO': 'inline label - visible with data', 'LICITACAO': 'inline label - visible with data', 'STATUS': 'inline label - visible with data', 'SECRETARIA': 'inline label - visible with data', });
+lyr_ACAO_CIVIL_PUBLICA_528.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
