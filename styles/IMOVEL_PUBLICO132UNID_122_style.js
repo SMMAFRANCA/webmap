@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_IMOVEL_PUBLICO130UNID_122 = function(feature, resolution){
+var style_IMOVEL_PUBLICO132UNID_122 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
