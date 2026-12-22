@@ -763,3 +763,30 @@ function fnc__specialcol_(values, context) {
 function fnc_project_color(values, context) {
     return false;
 };
+
+
+
+function exp_label_PONTOS_MONITORAMENTO_SABESP_127_eval_expression(context) {
+    // 'SABESP - ' || CORPO_HIDRICO
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return ('SABESP - ' + feature.get('CORPO_HIDRICO') );
+    } else {
+        return ('SABESP - ' + feature.get('CORPO_HIDRICO') );
+    }
+}
+
+
+function exp_label_PONTOS_MONITORAMENTO_SMMA_128_eval_expression(context) {
+    // 'SMMA - ' || CORPO_HIDRICO
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return ('SMMA - ' + feature.get('CORPO_HIDRICO') );
+    } else {
+        return ('SMMA - ' + feature.get('CORPO_HIDRICO') );
+    }
+}
