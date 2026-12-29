@@ -19,8 +19,8 @@ var style_PONTOS_MONITORAMENTO_SMMA_128 = function(feature, resolution){
     var overflow = false;
     var repeat = 0;
     var placement = 'point';
-    if (exp_label_PONTOS_MONITORAMENTO_SMMA_128_eval_expression(context) !== null) {
-        labelText = String(exp_label_PONTOS_MONITORAMENTO_SMMA_128_eval_expression(context));
+    if (feature.get("CORPO_HIDRICO") !== null) {
+        labelText = String(feature.get("CORPO_HIDRICO"));
     }
     var style = [ new ol.style.Style({
         image: new ol.style.Circle({radius: 8.0 + size,
